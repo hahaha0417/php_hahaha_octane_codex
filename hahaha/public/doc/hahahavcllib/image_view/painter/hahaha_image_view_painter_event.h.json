@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_image_view_painter_event.h",
+  "relativePath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h",
+  "directoryPath": "hahahavcllib/image_view/painter",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 828,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L21",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_view",
+      "qualifiedName": "hahaha_image_view",
+      "signature": "class hahaha_image_view;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L24",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_view_painter_event",
+      "qualifiedName": "hahaha_image_view_painter_event",
+      "signature": "class hahaha_image_view_painter_event",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 30,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L30",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_image_view_painter_event\u0026 hivpe);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 47,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L47",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_image_view_painter_event\u0026\u0026 hivpe);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 49,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L49",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 52,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L52",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "On_Paint_Begin",
+      "qualifiedName": "On_Paint_Begin",
+      "signature": "virtual halib_def::image_view_result On_Paint_Begin(hahahalib::hahaha_image_view\u0026 image_view /* \u76EE\u524D\u6B63\u5728\u8655\u7406\u7684 image view \u7269\u4EF6\u3002 */);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 259,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L259",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "On_Paint_Design",
+      "qualifiedName": "On_Paint_Design",
+      "signature": "virtual halib_def::image_view_result On_Paint_Design(hahahalib::hahaha_image_view\u0026 image_view /* \u76EE\u524D\u6B63\u5728\u8655\u7406\u7684 image view \u7269\u4EF6\u3002 */);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 473,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L473",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "On_Paint_End",
+      "qualifiedName": "On_Paint_End",
+      "signature": "virtual halib_def::image_view_result On_Paint_End(hahahalib::hahaha_image_view\u0026 image_view /* \u76EE\u524D\u6B63\u5728\u8655\u7406\u7684 image view \u7269\u4EF6\u3002 */);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 686,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h#L686",
+      "children": []
+    }
+  ]
+}

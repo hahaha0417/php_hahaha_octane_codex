@@ -1,0 +1,133 @@
+{
+  "fileName": "hahaha_shape_function_line.h",
+  "relativePath": "hahahalib/shape/function/hahaha_shape_function_line.h",
+  "directoryPath": "hahahalib/shape/function",
+  "sourceFilePath": "D:/hahahalib/hahahalib/shape/function/hahaha_shape_function_line.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/shape/function/hahaha_shape_function_line.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 78,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L14",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "shape",
+      "qualifiedName": "shape",
+      "signature": "namespace shape",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L20",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_shape_function_line",
+      "qualifiedName": "hahaha_shape_function_line",
+      "signature": "class hahaha_shape_function_line",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L24",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Slope",
+      "qualifiedName": "Slope",
+      "signature": "static double Slope(const hahahalib::hahaha_line\u003CT\u003E\u0026 line);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 30,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L30",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Is_On_Line",
+      "qualifiedName": "Is_On_Line",
+      "signature": "static bool Is_On_Line(const hahahalib::hahaha_line\u003CT\u003E\u0026 line, const hahahalib::hahaha_point\u003CT\u003E\u0026 point);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 33,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L33",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Is_Parallel",
+      "qualifiedName": "Is_Parallel",
+      "signature": "static bool Is_Parallel(const hahahalib::hahaha_line\u003CT\u003E\u0026 line1, const hahahalib::hahaha_line\u003CT\u003E\u0026 line2);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 36,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L36",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Is_Coincident",
+      "qualifiedName": "Is_Coincident",
+      "signature": "static bool Is_Coincident(const hahahalib::hahaha_line\u003CT\u003E\u0026 line1, const hahahalib::hahaha_line\u003CT\u003E\u0026 line2);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 39,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L39",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Intersection_Point",
+      "qualifiedName": "Intersection_Point",
+      "signature": "static bool Intersection_Point(const hahahalib::hahaha_line\u003CT\u003E\u0026 line1, const hahahalib::hahaha_line\u003CT\u003E\u0026 line2, hahahalib::hahaha_point\u003CT\u003E\u0026 intersection);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Is_On_Line_With_Tolerance",
+      "qualifiedName": "Is_On_Line_With_Tolerance",
+      "signature": "static bool Is_On_Line_With_Tolerance(const hahahalib::hahaha_line\u003CT\u003E\u0026 line, const hahahalib::hahaha_point\u003CT\u003E\u0026 point, double tolerance = 5.0);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L44",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_shape",
+      "qualifiedName": "halib_shape",
+      "signature": "namespace halib_shape",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 63,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_line.h#L63",
+      "children": []
+    }
+  ]
+}

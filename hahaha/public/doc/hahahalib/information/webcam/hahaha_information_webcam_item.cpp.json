@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_information_webcam_item.cpp",
+  "relativePath": "hahahalib/information/webcam/hahaha_information_webcam_item.cpp",
+  "directoryPath": "hahahalib/information/webcam",
+  "sourceFilePath": "D:/hahahalib/hahahalib/information/webcam/hahaha_information_webcam_item.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/information/webcam/hahaha_information_webcam_item.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 79,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 12,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.cpp#L12",
+      "children": []
+    }
+  ]
+}

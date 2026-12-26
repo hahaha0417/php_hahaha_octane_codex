@@ -1,0 +1,61 @@
+{
+  "fileName": "hahaha_define_image_view_view_thumbnail_interpolatation.h",
+  "relativePath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h",
+  "directoryPath": "hahahavcllib/define/image_view",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 59,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h#L13",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_view",
+      "qualifiedName": "image_view",
+      "signature": "namespace image_view",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h#L17",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_image_view_view_thumbnail_interpolation",
+      "qualifiedName": "hahaha_define_image_view_view_thumbnail_interpolation",
+      "signature": "enum class hahaha_define_image_view_view_thumbnail_interpolation",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h#L20",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def",
+      "qualifiedName": "halib_def",
+      "signature": "namespace halib_def",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 45,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h#L45",
+      "children": []
+    }
+  ]
+}

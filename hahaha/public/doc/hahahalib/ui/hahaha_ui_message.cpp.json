@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_ui_message.cpp",
+  "relativePath": "hahahalib/ui/hahaha_ui_message.cpp",
+  "directoryPath": "hahahalib/ui",
+  "sourceFilePath": "D:/hahahalib/hahahalib/ui/hahaha_ui_message.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ui/hahaha_ui_message.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/ui/hahaha_ui_message.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 100,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ui/hahaha_ui_message.cpp#L13",
+      "children": []
+    }
+  ]
+}

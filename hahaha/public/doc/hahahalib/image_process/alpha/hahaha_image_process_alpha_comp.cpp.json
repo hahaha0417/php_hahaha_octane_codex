@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_image_process_alpha_comp.cpp",
+  "relativePath": "hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp",
+  "directoryPath": "hahahalib/image_process/alpha",
+  "sourceFilePath": "D:/hahahalib/hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 82,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp#L13",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp#L19",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "alpha",
+      "qualifiedName": "alpha",
+      "signature": "namespace alpha",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp#L23",
+      "children": []
+    }
+  ]
+}

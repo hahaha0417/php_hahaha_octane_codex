@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_define_shape_rectangle_control_point.cpp",
+  "relativePath": "hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.cpp",
+  "directoryPath": "hahahalib/define/shape",
+  "sourceFilePath": "D:/hahahalib/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 27,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.cpp#L11",
+      "children": []
+    }
+  ]
+}

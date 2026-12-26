@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_token_wstring.h",
+  "relativePath": "hahahalib/token/hahaha_token_wstring.h",
+  "directoryPath": "hahahalib/token",
+  "sourceFilePath": "D:/hahahalib/hahahalib/token/hahaha_token_wstring.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_wstring.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/token/hahaha_token_wstring.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 63,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_wstring.h#L13",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_wstring_token",
+      "qualifiedName": "hahaha_wstring_token",
+      "signature": "class hahaha_wstring_token",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_wstring.h#L17",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_wstring_token\u0026 hwt);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 34,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_wstring.h#L34",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_wstring_token\u0026\u0026 hwt) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 36,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_wstring.h#L36",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 39,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_wstring.h#L39",
+      "children": []
+    }
+  ]
+}

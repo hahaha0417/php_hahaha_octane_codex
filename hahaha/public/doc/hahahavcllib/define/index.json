@@ -1,0 +1,37 @@
+{
+  "name": "define",
+  "relativePath": "hahahavcllib/define",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "image_view",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/define/image_view",
+      "jsonPath": "hahahavcllib/define/image_view/index.json"
+    },
+    {
+      "name": "parameter_mapping",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/define/parameter_mapping",
+      "jsonPath": "hahahavcllib/define/parameter_mapping/index.json"
+    },
+    {
+      "name": "vcl",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/define/vcl",
+      "jsonPath": "hahahavcllib/define/vcl/index.json"
+    },
+    {
+      "name": "hahaha_define_vcl_event.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/hahaha_define_vcl_event.cpp",
+      "jsonPath": "hahahavcllib/define/hahaha_define_vcl_event.cpp.json"
+    },
+    {
+      "name": "hahaha_define_vcl_event.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/hahaha_define_vcl_event.h",
+      "jsonPath": "hahahavcllib/define/hahaha_define_vcl_event.h.json"
+    }
+  ]
+}

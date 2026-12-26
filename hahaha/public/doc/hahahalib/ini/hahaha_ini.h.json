@@ -1,0 +1,97 @@
+{
+  "fileName": "hahaha_ini.h",
+  "relativePath": "hahahalib/ini/hahaha_ini.h",
+  "directoryPath": "hahahalib/ini",
+  "sourceFilePath": "D:/hahahalib/hahahalib/ini/hahaha_ini.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/ini/hahaha_ini.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 117,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h#L13",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_ini",
+      "qualifiedName": "hahaha_ini",
+      "signature": "class hahaha_ini",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h#L19",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_ini\u0026 hi);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 36,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h#L36",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_ini\u0026\u0026 hi) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 38,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h#L38",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 41,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h#L41",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Set_File_Name",
+      "qualifiedName": "Set_File_Name",
+      "signature": "int Set_File_Name(const std::wstring\u0026 file_name);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h#L44",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Get_File_Name",
+      "qualifiedName": "Get_File_Name",
+      "signature": "int Get_File_Name(std::wstring\u0026 file_name);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.h#L46",
+      "children": []
+    }
+  ]
+}

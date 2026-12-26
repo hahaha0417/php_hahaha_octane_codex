@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_empty.h",
+  "relativePath": "hahahalib/empty/hahaha_empty.h",
+  "directoryPath": "hahahalib/empty",
+  "sourceFilePath": "D:/hahahalib/hahahalib/empty/hahaha_empty.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/empty/hahaha_empty.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/empty/hahaha_empty.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 51,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/empty/hahaha_empty.h#L11",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_empty",
+      "qualifiedName": "hahaha_empty",
+      "signature": "class hahaha_empty",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/empty/hahaha_empty.h#L15",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_empty\u0026 he);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 32,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/empty/hahaha_empty.h#L32",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_empty\u0026\u0026 he) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 34,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/empty/hahaha_empty.h#L34",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 37,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/empty/hahaha_empty.h#L37",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "fileName": "hahaha_shape_function_roi.cpp",
+  "relativePath": "hahahalib/shape/function/hahaha_shape_function_roi.cpp",
+  "directoryPath": "hahahalib/shape/function",
+  "sourceFilePath": "D:/hahahalib/hahahalib/shape/function/hahaha_shape_function_roi.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/shape/function/hahaha_shape_function_roi.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 372,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.cpp#L11",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "shape",
+      "qualifiedName": "shape",
+      "signature": "namespace shape",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.cpp#L17",
+      "children": []
+    }
+  ]
+}

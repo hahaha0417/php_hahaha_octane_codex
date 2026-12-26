@@ -1,0 +1,25 @@
+{
+  "fileName": "hahahagarbagelib.cpp",
+  "relativePath": "hahahagarbagelib/hahahagarbagelib.cpp",
+  "directoryPath": "hahahagarbagelib",
+  "sourceFilePath": "D:/hahahalib/hahahagarbagelib/hahahagarbagelib.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahagarbagelib/hahahagarbagelib.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahagarbagelib/hahahagarbagelib.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 24,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 12,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahagarbagelib/hahahagarbagelib.cpp#L12",
+      "children": []
+    }
+  ]
+}

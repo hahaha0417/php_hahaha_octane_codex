@@ -1,0 +1,19 @@
+{
+  "name": "xml",
+  "relativePath": "hahahalib/xml",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_xml.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/xml/hahaha_xml.cpp",
+      "jsonPath": "hahahalib/xml/hahaha_xml.cpp.json"
+    },
+    {
+      "name": "hahaha_xml.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/xml/hahaha_xml.h",
+      "jsonPath": "hahahalib/xml/hahaha_xml.h.json"
+    }
+  ]
+}

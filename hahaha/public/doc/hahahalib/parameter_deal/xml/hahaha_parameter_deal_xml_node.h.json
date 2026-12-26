@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_parameter_deal_xml_node.h",
+  "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h",
+  "directoryPath": "hahahalib/parameter_deal/xml",
+  "sourceFilePath": "D:/hahahalib/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 81,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L18",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_parameter_deal_xml_attribute",
+      "qualifiedName": "hahaha_parameter_deal_xml_attribute",
+      "signature": "class hahaha_parameter_deal_xml_attribute;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L21",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_parameter_deal_xml_node",
+      "qualifiedName": "hahaha_parameter_deal_xml_node",
+      "signature": "class hahaha_parameter_deal_xml_node;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 22,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L22",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_parameter_deal_xml_item",
+      "qualifiedName": "hahaha_parameter_deal_xml_item",
+      "signature": "class hahaha_parameter_deal_xml_item;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L23",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_parameter_deal_xml",
+      "qualifiedName": "hahaha_parameter_deal_xml",
+      "signature": "class hahaha_parameter_deal_xml;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L24",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_parameter_deal_xml_node",
+      "qualifiedName": "hahaha_parameter_deal_xml_node",
+      "signature": "class hahaha_parameter_deal_xml_node",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 26,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L26",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_parameter_deal_xml_node\u0026 hpdxn);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 43,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L43",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_parameter_deal_xml_node\u0026\u0026 hpdxn) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 45,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L45",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 48,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h#L48",
+      "children": []
+    }
+  ]
+}

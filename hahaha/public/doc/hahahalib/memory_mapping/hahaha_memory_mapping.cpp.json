@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_memory_mapping.cpp",
+  "relativePath": "hahahalib/memory_mapping/hahaha_memory_mapping.cpp",
+  "directoryPath": "hahahalib/memory_mapping",
+  "sourceFilePath": "D:/hahahalib/hahahalib/memory_mapping/hahaha_memory_mapping.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/memory_mapping/hahaha_memory_mapping.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 187,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.cpp#L17",
+      "children": []
+    }
+  ]
+}

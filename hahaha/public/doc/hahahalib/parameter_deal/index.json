@@ -1,0 +1,43 @@
+{
+  "name": "parameter_deal",
+  "relativePath": "hahahalib/parameter_deal",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "ini",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/parameter_deal/ini",
+      "jsonPath": "hahahalib/parameter_deal/ini/index.json"
+    },
+    {
+      "name": "xml",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/parameter_deal/xml",
+      "jsonPath": "hahahalib/parameter_deal/xml/index.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_ini.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/hahaha_parameter_deal_ini.cpp",
+      "jsonPath": "hahahalib/parameter_deal/hahaha_parameter_deal_ini.cpp.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_ini.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/hahaha_parameter_deal_ini.h",
+      "jsonPath": "hahahalib/parameter_deal/hahaha_parameter_deal_ini.h.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/hahaha_parameter_deal_xml.cpp",
+      "jsonPath": "hahahalib/parameter_deal/hahaha_parameter_deal_xml.cpp.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/hahaha_parameter_deal_xml.h",
+      "jsonPath": "hahahalib/parameter_deal/hahaha_parameter_deal_xml.h.json"
+    }
+  ]
+}

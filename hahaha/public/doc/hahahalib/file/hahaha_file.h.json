@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_file.h",
+  "relativePath": "hahahalib/file/hahaha_file.h",
+  "directoryPath": "hahahalib/file",
+  "sourceFilePath": "D:/hahahalib/hahahalib/file/hahaha_file.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/file/hahaha_file.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/file/hahaha_file.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 29,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 16,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/file/hahaha_file.h#L16",
+      "children": []
+    }
+  ]
+}

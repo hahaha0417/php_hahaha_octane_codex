@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_parameter_mapping.cpp",
+  "relativePath": "hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp",
+  "directoryPath": "hahahavcllib/parameter_mapping",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 218,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp#L13",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Parameter_To_Field",
+      "qualifiedName": "Parameter_To_Field",
+      "signature": "return Parameter_To_Field(items);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 78,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp#L78",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Field_To_Parameter",
+      "qualifiedName": "Field_To_Parameter",
+      "signature": "return Field_To_Parameter(items);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 82,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp#L82",
+      "children": []
+    }
+  ]
+}

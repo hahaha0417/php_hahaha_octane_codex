@@ -1,0 +1,133 @@
+{
+  "fileName": "hahaha_information_monitor.h",
+  "relativePath": "hahahalib/information/hahaha_information_monitor.h",
+  "directoryPath": "hahahalib/information",
+  "sourceFilePath": "D:/hahahalib/hahahalib/information/hahaha_information_monitor.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/information/hahaha_information_monitor.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 77,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L17",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_information_monitor_item",
+      "qualifiedName": "hahaha_information_monitor_item",
+      "signature": "class hahaha_information_monitor_item;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L20",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_information_monitor",
+      "qualifiedName": "hahaha_information_monitor",
+      "signature": "class hahaha_information_monitor",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 22,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L22",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_information_monitor\u0026 him);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 39,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L39",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_information_monitor\u0026\u0026 him) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 41,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L41",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L44",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Get_All",
+      "qualifiedName": "Get_All",
+      "signature": "int Get_All();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 55,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L55",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Get_Monitor_Primary_Index",
+      "qualifiedName": "Get_Monitor_Primary_Index",
+      "signature": "int Get_Monitor_Primary_Index();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 58,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L58",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Get_Monitor_Model_From_HMonitor",
+      "qualifiedName": "Get_Monitor_Model_From_HMonitor",
+      "signature": "std::wstring Get_Monitor_Model_From_HMonitor(HMONITOR hmonitor);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 60,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L60",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Parse_Edid_Model",
+      "qualifiedName": "Parse_Edid_Model",
+      "signature": "std::wstring Parse_Edid_Model(const BYTE* edid_data, DWORD data_size);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 62,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_monitor.h#L62",
+      "children": []
+    }
+  ]
+}

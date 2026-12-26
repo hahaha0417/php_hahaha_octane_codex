@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_capture_form_gdi.cpp",
+  "relativePath": "hahahalib/capture/form/hahaha_capture_form_gdi.cpp",
+  "directoryPath": "hahahalib/capture/form",
+  "sourceFilePath": "D:/hahahalib/hahahalib/capture/form/hahaha_capture_form_gdi.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/capture/form/hahaha_capture_form_gdi.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 490,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "/ \u2605 \u8981\u4E0D\u8981\u5305\u542B\u6A19\u984C\u6B04\uFF1F",
+      "rawComment": "/ \u2605 \u8981\u4E0D\u8981\u5305\u542B\u6A19\u984C\u6B04\uFF1F\r\n/\tcap.Grab();\r\n/\tcap.Grab(halib::roi());",
+      "accessModifier": "public",
+      "lineNumber": 41,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.cpp#L41",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "pixels_",
+      "qualifiedName": "pixels_",
+      "signature": "std::vector\u003Cuint32_t\u003E pixels_(w_ * h_);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 303,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.cpp#L303",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "pixels_",
+      "qualifiedName": "pixels_",
+      "signature": "std::vector\u003Cuint32_t\u003E pixels_(w_ * h_);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 408,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.cpp#L408",
+      "children": []
+    }
+  ]
+}

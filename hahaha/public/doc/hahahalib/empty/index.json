@@ -1,0 +1,19 @@
+{
+  "name": "empty",
+  "relativePath": "hahahalib/empty",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_empty.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/empty/hahaha_empty.cpp",
+      "jsonPath": "hahahalib/empty/hahaha_empty.cpp.json"
+    },
+    {
+      "name": "hahaha_empty.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/empty/hahaha_empty.h",
+      "jsonPath": "hahahalib/empty/hahaha_empty.h.json"
+    }
+  ]
+}

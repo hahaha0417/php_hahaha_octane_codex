@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_form_image_view_2.h",
+  "relativePath": "hahahavcllib/image_view/form/hahaha_form_image_view_2.h",
+  "directoryPath": "hahahavcllib/image_view/form",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/image_view/form/hahaha_form_image_view_2.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/form/hahaha_form_image_view_2.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/image_view/form/hahaha_form_image_view_2.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 20,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/form/hahaha_form_image_view_2.h#L11",
+      "children": []
+    }
+  ]
+}

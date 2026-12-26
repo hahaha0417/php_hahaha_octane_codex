@@ -1,0 +1,67 @@
+{
+  "name": "bitmap",
+  "relativePath": "hahahalib/bitmap",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "base",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/bitmap/base",
+      "jsonPath": "hahahalib/bitmap/base/index.json"
+    },
+    {
+      "name": "function",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/bitmap/function",
+      "jsonPath": "hahahalib/bitmap/function/index.json"
+    },
+    {
+      "name": "hahaha_c_bitmap.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap.cpp",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap.cpp.json"
+    },
+    {
+      "name": "hahaha_c_bitmap.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap.h",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap.h.json"
+    },
+    {
+      "name": "hahaha_c_bitmap_alloc.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap_alloc.cpp",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap_alloc.cpp.json"
+    },
+    {
+      "name": "hahaha_c_bitmap_alloc.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap_alloc.h",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap_alloc.h.json"
+    },
+    {
+      "name": "hahaha_c_bitmap_ptr.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap_ptr.cpp",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap_ptr.cpp.json"
+    },
+    {
+      "name": "hahaha_c_bitmap_ptr.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap_ptr.h",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap_ptr.h.json"
+    },
+    {
+      "name": "hahaha_c_bitmap_share.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap_share.cpp",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap_share.cpp.json"
+    },
+    {
+      "name": "hahaha_c_bitmap_share.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/hahaha_c_bitmap_share.h",
+      "jsonPath": "hahahalib/bitmap/hahaha_c_bitmap_share.h.json"
+    }
+  ]
+}

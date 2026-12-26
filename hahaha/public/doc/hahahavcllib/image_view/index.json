@@ -1,0 +1,67 @@
+{
+  "name": "image_view",
+  "relativePath": "hahahavcllib/image_view",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "define",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/image_view/define",
+      "jsonPath": "hahahavcllib/image_view/define/index.json"
+    },
+    {
+      "name": "form",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/image_view/form",
+      "jsonPath": "hahahavcllib/image_view/form/index.json"
+    },
+    {
+      "name": "image_view",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/image_view/image_view",
+      "jsonPath": "hahahavcllib/image_view/image_view/index.json"
+    },
+    {
+      "name": "painter",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/image_view/painter",
+      "jsonPath": "hahahavcllib/image_view/painter/index.json"
+    },
+    {
+      "name": "hahaha_form_image_view.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/hahaha_form_image_view.cpp",
+      "jsonPath": "hahahavcllib/image_view/hahaha_form_image_view.cpp.json"
+    },
+    {
+      "name": "hahaha_form_image_view.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/hahaha_form_image_view.h",
+      "jsonPath": "hahahavcllib/image_view/hahaha_form_image_view.h.json"
+    },
+    {
+      "name": "hahaha_image_view.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/hahaha_image_view.cpp",
+      "jsonPath": "hahahavcllib/image_view/hahaha_image_view.cpp.json"
+    },
+    {
+      "name": "hahaha_image_view.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/hahaha_image_view.h",
+      "jsonPath": "hahahavcllib/image_view/hahaha_image_view.h.json"
+    },
+    {
+      "name": "hahaha_image_view_painter.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/hahaha_image_view_painter.cpp",
+      "jsonPath": "hahahavcllib/image_view/hahaha_image_view_painter.cpp.json"
+    },
+    {
+      "name": "hahaha_image_view_painter.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/hahaha_image_view_painter.h",
+      "jsonPath": "hahahavcllib/image_view/hahaha_image_view_painter.h.json"
+    }
+  ]
+}

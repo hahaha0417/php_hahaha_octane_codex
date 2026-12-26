@@ -1,0 +1,31 @@
+{
+  "name": "token",
+  "relativePath": "hahahalib/token",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_token_string.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/token/hahaha_token_string.cpp",
+      "jsonPath": "hahahalib/token/hahaha_token_string.cpp.json"
+    },
+    {
+      "name": "hahaha_token_string.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/token/hahaha_token_string.h",
+      "jsonPath": "hahahalib/token/hahaha_token_string.h.json"
+    },
+    {
+      "name": "hahaha_token_wstring.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/token/hahaha_token_wstring.cpp",
+      "jsonPath": "hahahalib/token/hahaha_token_wstring.cpp.json"
+    },
+    {
+      "name": "hahaha_token_wstring.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/token/hahaha_token_wstring.h",
+      "jsonPath": "hahahalib/token/hahaha_token_wstring.h.json"
+    }
+  ]
+}

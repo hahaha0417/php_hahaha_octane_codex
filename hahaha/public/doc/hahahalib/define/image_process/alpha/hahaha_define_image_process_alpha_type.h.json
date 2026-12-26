@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_define_image_process_alpha_type.h",
+  "relativePath": "hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h",
+  "directoryPath": "hahahalib/define/image_process/alpha",
+  "sourceFilePath": "D:/hahahalib/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 74,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h#L11",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h#L15",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "alpha",
+      "qualifiedName": "alpha",
+      "signature": "namespace alpha",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h#L20",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_image_process_alpha_type",
+      "qualifiedName": "hahaha_define_image_process_alpha_type",
+      "signature": "enum class hahaha_define_image_process_alpha_type",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h#L23",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def_image",
+      "qualifiedName": "halib_def_image",
+      "signature": "namespace halib_def_image",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 57,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/alpha/hahaha_define_image_process_alpha_type.h#L57",
+      "children": []
+    }
+  ]
+}

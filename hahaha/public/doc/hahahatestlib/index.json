@@ -1,0 +1,19 @@
+{
+  "name": "hahahatestlib",
+  "relativePath": "hahahatestlib",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahahatestlib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahatestlib/hahahatestlib.cpp",
+      "jsonPath": "hahahatestlib/hahahatestlib.cpp.json"
+    },
+    {
+      "name": "hahahatestlib.h",
+      "nodeType": "file",
+      "relativePath": "hahahatestlib/hahahatestlib.h",
+      "jsonPath": "hahahatestlib/hahahatestlib.h.json"
+    }
+  ]
+}

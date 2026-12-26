@@ -1,0 +1,61 @@
+{
+  "name": "information",
+  "relativePath": "hahahalib/information",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "monitor",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/information/monitor",
+      "jsonPath": "hahahalib/information/monitor/index.json"
+    },
+    {
+      "name": "process",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/information/process",
+      "jsonPath": "hahahalib/information/process/index.json"
+    },
+    {
+      "name": "webcam",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/information/webcam",
+      "jsonPath": "hahahalib/information/webcam/index.json"
+    },
+    {
+      "name": "hahaha_information_monitor.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/hahaha_information_monitor.cpp",
+      "jsonPath": "hahahalib/information/hahaha_information_monitor.cpp.json"
+    },
+    {
+      "name": "hahaha_information_monitor.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/hahaha_information_monitor.h",
+      "jsonPath": "hahahalib/information/hahaha_information_monitor.h.json"
+    },
+    {
+      "name": "hahaha_information_process.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/hahaha_information_process.cpp",
+      "jsonPath": "hahahalib/information/hahaha_information_process.cpp.json"
+    },
+    {
+      "name": "hahaha_information_process.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/hahaha_information_process.h",
+      "jsonPath": "hahahalib/information/hahaha_information_process.h.json"
+    },
+    {
+      "name": "hahaha_information_webcam.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/hahaha_information_webcam.cpp",
+      "jsonPath": "hahahalib/information/hahaha_information_webcam.cpp.json"
+    },
+    {
+      "name": "hahaha_information_webcam.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/hahaha_information_webcam.h",
+      "jsonPath": "hahahalib/information/hahaha_information_webcam.h.json"
+    }
+  ]
+}

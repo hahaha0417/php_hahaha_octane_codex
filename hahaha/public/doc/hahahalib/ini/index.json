@@ -1,0 +1,19 @@
+{
+  "name": "ini",
+  "relativePath": "hahahalib/ini",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_ini.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/ini/hahaha_ini.cpp",
+      "jsonPath": "hahahalib/ini/hahaha_ini.cpp.json"
+    },
+    {
+      "name": "hahaha_ini.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/ini/hahaha_ini.h",
+      "jsonPath": "hahahalib/ini/hahaha_ini.h.json"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_image_process_wrap_affine.cpp",
+  "relativePath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp",
+  "directoryPath": "hahahalib/image_process/wrap_affine",
+  "sourceFilePath": "D:/hahahalib/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 221,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp#L13",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp#L19",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "warp_affine",
+      "qualifiedName": "warp_affine",
+      "signature": "namespace warp_affine",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp#L24",
+      "children": []
+    }
+  ]
+}

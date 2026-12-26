@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_rs232.cpp",
+  "relativePath": "hahahalib/rs232/hahaha_rs232.cpp",
+  "directoryPath": "hahahalib/rs232",
+  "sourceFilePath": "D:/hahahalib/hahahalib/rs232/hahaha_rs232.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/rs232/hahaha_rs232.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/rs232/hahaha_rs232.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 568,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/rs232/hahaha_rs232.cpp#L14",
+      "children": []
+    }
+  ]
+}

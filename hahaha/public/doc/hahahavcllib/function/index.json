@@ -1,0 +1,13 @@
+{
+  "name": "function",
+  "relativePath": "hahahavcllib/function",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "bitmap",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/function/bitmap",
+      "jsonPath": "hahahavcllib/function/bitmap/index.json"
+    }
+  ]
+}

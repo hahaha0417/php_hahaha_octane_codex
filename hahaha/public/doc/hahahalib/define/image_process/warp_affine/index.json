@@ -1,0 +1,31 @@
+{
+  "name": "warp_affine",
+  "relativePath": "hahahalib/define/image_process/warp_affine",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_image_process_warp_affine.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.cpp",
+      "jsonPath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_process_warp_affine.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h",
+      "jsonPath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h.json"
+    },
+    {
+      "name": "hahaha_define_image_process_warp_affine_rotate.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine_rotate.cpp",
+      "jsonPath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine_rotate.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_process_warp_affine_rotate.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine_rotate.h",
+      "jsonPath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine_rotate.h.json"
+    }
+  ]
+}

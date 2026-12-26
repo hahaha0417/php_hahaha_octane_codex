@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_function_image.cpp",
+  "relativePath": "hahahalib/function/hahaha_function_image.cpp",
+  "directoryPath": "hahahalib/function",
+  "sourceFilePath": "D:/hahahalib/hahahalib/function/hahaha_function_image.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/function/hahaha_function_image.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 365,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 12,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.cpp#L12",
+      "children": []
+    }
+  ]
+}

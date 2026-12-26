@@ -1,0 +1,31 @@
+{
+  "name": "form",
+  "relativePath": "hahahalib/capture/form",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_capture_form_desktop_duplication.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp",
+      "jsonPath": "hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_form_desktop_duplication.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/form/hahaha_capture_form_desktop_duplication.h",
+      "jsonPath": "hahahalib/capture/form/hahaha_capture_form_desktop_duplication.h.json"
+    },
+    {
+      "name": "hahaha_capture_form_gdi.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/form/hahaha_capture_form_gdi.cpp",
+      "jsonPath": "hahahalib/capture/form/hahaha_capture_form_gdi.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_form_gdi.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/form/hahaha_capture_form_gdi.h",
+      "jsonPath": "hahahalib/capture/form/hahaha_capture_form_gdi.h.json"
+    }
+  ]
+}

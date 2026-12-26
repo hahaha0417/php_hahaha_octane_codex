@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_c_bitmap_ptr.h",
+  "relativePath": "hahahalib/bitmap/hahaha_c_bitmap_ptr.h",
+  "directoryPath": "hahahalib/bitmap",
+  "sourceFilePath": "D:/hahahalib/hahahalib/bitmap/hahaha_c_bitmap_ptr.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 144,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L15",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_c_bitmap_ptr",
+      "qualifiedName": "hahaha_c_bitmap_ptr",
+      "signature": "class hahaha_c_bitmap_ptr : public hahaha_c_bitmap\u003CT, U\u003E",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L19",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_c_bitmap_ptr\u0026 hcbp);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_c_bitmap_ptr\u0026\u0026 hcbp) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "virtual int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 45,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L45",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Resize",
+      "qualifiedName": "Resize",
+      "signature": "virtual int Resize(const int\u0026 width, const int\u0026 height);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 49,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L49",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Clear",
+      "qualifiedName": "Clear",
+      "signature": "virtual int Clear();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 51,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L51",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 68,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L68",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib",
+      "qualifiedName": "halib",
+      "signature": "namespace halib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 93,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/hahaha_c_bitmap_ptr.h#L93",
+      "children": []
+    }
+  ]
+}

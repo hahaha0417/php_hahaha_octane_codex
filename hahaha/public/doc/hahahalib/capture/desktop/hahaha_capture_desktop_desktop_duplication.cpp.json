@@ -1,0 +1,37 @@
+{
+  "fileName": "hahaha_capture_desktop_desktop_duplication.cpp",
+  "relativePath": "hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp",
+  "directoryPath": "hahahalib/capture/desktop",
+  "sourceFilePath": "D:/hahahalib/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 424,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp#L19",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "pixels_",
+      "qualifiedName": "pixels_",
+      "signature": "std::vector\u003Cuint32_t\u003E pixels_(w_ * h_);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 364,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp#L364",
+      "children": []
+    }
+  ]
+}

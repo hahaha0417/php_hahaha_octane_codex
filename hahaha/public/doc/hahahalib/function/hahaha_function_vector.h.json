@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_function_vector.h",
+  "relativePath": "hahahalib/function/hahaha_function_vector.h",
+  "directoryPath": "hahahalib/function",
+  "sourceFilePath": "D:/hahahalib/hahahalib/function/hahaha_function_vector.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_vector.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/function/hahaha_function_vector.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 95,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 16,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_vector.h#L16",
+      "children": []
+    }
+  ]
+}

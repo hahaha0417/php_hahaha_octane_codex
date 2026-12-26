@@ -1,0 +1,43 @@
+{
+  "name": "timer",
+  "relativePath": "hahahalib/timer",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_timer.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/timer/hahaha_timer.cpp",
+      "jsonPath": "hahahalib/timer/hahaha_timer.cpp.json"
+    },
+    {
+      "name": "hahaha_timer.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/timer/hahaha_timer.h",
+      "jsonPath": "hahahalib/timer/hahaha_timer.h.json"
+    },
+    {
+      "name": "hahaha_timer_chrono.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/timer/hahaha_timer_chrono.cpp",
+      "jsonPath": "hahahalib/timer/hahaha_timer_chrono.cpp.json"
+    },
+    {
+      "name": "hahaha_timer_chrono.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/timer/hahaha_timer_chrono.h",
+      "jsonPath": "hahahalib/timer/hahaha_timer_chrono.h.json"
+    },
+    {
+      "name": "hahaha_timer_high_precision.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/timer/hahaha_timer_high_precision.cpp",
+      "jsonPath": "hahahalib/timer/hahaha_timer_high_precision.cpp.json"
+    },
+    {
+      "name": "hahaha_timer_high_precision.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/timer/hahaha_timer_high_precision.h",
+      "jsonPath": "hahahalib/timer/hahaha_timer_high_precision.h.json"
+    }
+  ]
+}

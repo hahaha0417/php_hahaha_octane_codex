@@ -1,0 +1,37 @@
+{
+  "fileName": "hahaha_bitmap_function_bitmap.cpp",
+  "relativePath": "hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp",
+  "directoryPath": "hahahalib/bitmap/function/base",
+  "sourceFilePath": "D:/hahahalib/hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 220,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp#L11",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "bitmap",
+      "qualifiedName": "bitmap",
+      "signature": "namespace bitmap",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp#L17",
+      "children": []
+    }
+  ]
+}

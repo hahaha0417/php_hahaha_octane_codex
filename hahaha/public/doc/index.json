@@ -1,0 +1,43 @@
+{
+  "name": "hahahalib",
+  "relativePath": ".",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahahadumplib",
+      "nodeType": "folder",
+      "relativePath": "hahahadumplib",
+      "jsonPath": "hahahadumplib/index.json"
+    },
+    {
+      "name": "hahahagarbagelib",
+      "nodeType": "folder",
+      "relativePath": "hahahagarbagelib",
+      "jsonPath": "hahahagarbagelib/index.json"
+    },
+    {
+      "name": "hahahalib",
+      "nodeType": "folder",
+      "relativePath": "hahahalib",
+      "jsonPath": "hahahalib/index.json"
+    },
+    {
+      "name": "hahaharecyclelib",
+      "nodeType": "folder",
+      "relativePath": "hahaharecyclelib",
+      "jsonPath": "hahaharecyclelib/index.json"
+    },
+    {
+      "name": "hahahatestlib",
+      "nodeType": "folder",
+      "relativePath": "hahahatestlib",
+      "jsonPath": "hahahatestlib/index.json"
+    },
+    {
+      "name": "hahahavcllib",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib",
+      "jsonPath": "hahahavcllib/index.json"
+    }
+  ]
+}

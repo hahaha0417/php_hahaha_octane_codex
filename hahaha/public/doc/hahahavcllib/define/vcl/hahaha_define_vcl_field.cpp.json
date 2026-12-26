@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_define_vcl_field.cpp",
+  "relativePath": "hahahavcllib/define/vcl/hahaha_define_vcl_field.cpp",
+  "directoryPath": "hahahavcllib/define/vcl",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/define/vcl/hahaha_define_vcl_field.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 27,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.cpp#L11",
+      "children": []
+    }
+  ]
+}

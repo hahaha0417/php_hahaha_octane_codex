@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_thread_pool_time_set_event_timer.h",
+  "relativePath": "hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h",
+  "directoryPath": "hahahalib/thread_pool",
+  "sourceFilePath": "D:/hahahalib/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 75,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L11",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_thread_pool_time_set_event_timer",
+      "qualifiedName": "hahaha_thread_pool_time_set_event_timer",
+      "signature": "class hahaha_thread_pool_time_set_event_timer",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L15",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_thread_pool_time_set_event_timer\u0026 htptset);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 32,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L32",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_thread_pool_time_set_event_timer\u0026\u0026 htptset) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 34,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L34",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 37,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L37",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Handle",
+      "qualifiedName": "Handle",
+      "signature": "virtual int Handle();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 52,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L52",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Create",
+      "qualifiedName": "Create",
+      "signature": "virtual int Create(DWORD due_timer, DWORD period);      // ms",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 55,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L55",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Change_Timer",
+      "qualifiedName": "Change_Timer",
+      "signature": "virtual int Change_Timer(DWORD due_timer, DWORD period);      // ms",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 56,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L56",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Close",
+      "qualifiedName": "Close",
+      "signature": "virtual int Close();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 58,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.h#L58",
+      "children": []
+    }
+  ]
+}

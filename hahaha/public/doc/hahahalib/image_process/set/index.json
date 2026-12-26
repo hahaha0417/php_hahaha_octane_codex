@@ -1,0 +1,19 @@
+{
+  "name": "set",
+  "relativePath": "hahahalib/image_process/set",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_image_process_set.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/set/hahaha_image_process_set.cpp",
+      "jsonPath": "hahahalib/image_process/set/hahaha_image_process_set.cpp.json"
+    },
+    {
+      "name": "hahaha_image_process_set.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/set/hahaha_image_process_set.h",
+      "jsonPath": "hahahalib/image_process/set/hahaha_image_process_set.h.json"
+    }
+  ]
+}

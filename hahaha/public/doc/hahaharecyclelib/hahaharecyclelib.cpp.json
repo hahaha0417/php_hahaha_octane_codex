@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaharecyclelib.cpp",
+  "relativePath": "hahaharecyclelib/hahaharecyclelib.cpp",
+  "directoryPath": "hahaharecyclelib",
+  "sourceFilePath": "D:/hahahalib/hahaharecyclelib/hahaharecyclelib.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahaharecyclelib/hahaharecyclelib.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahaharecyclelib/hahaharecyclelib.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 24,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 12,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahaharecyclelib/hahaharecyclelib.cpp#L12",
+      "children": []
+    }
+  ]
+}

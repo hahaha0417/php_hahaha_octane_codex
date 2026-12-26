@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_define_image_view.h",
+  "relativePath": "hahahavcllib/image_view/define/hahaha_define_image_view.h",
+  "directoryPath": "hahahavcllib/image_view/define",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/image_view/define/hahaha_define_image_view.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/define/hahaha_define_image_view.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/image_view/define/hahaha_define_image_view.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 23,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/define/hahaha_define_image_view.h#L11",
+      "children": []
+    }
+  ]
+}

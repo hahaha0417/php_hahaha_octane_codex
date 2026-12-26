@@ -1,0 +1,19 @@
+{
+  "name": "memory_mapping",
+  "relativePath": "hahahalib/memory_mapping",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_memory_mapping.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/memory_mapping/hahaha_memory_mapping.cpp",
+      "jsonPath": "hahahalib/memory_mapping/hahaha_memory_mapping.cpp.json"
+    },
+    {
+      "name": "hahaha_memory_mapping.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/memory_mapping/hahaha_memory_mapping.h",
+      "jsonPath": "hahahalib/memory_mapping/hahaha_memory_mapping.h.json"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "direct_show",
+  "relativePath": "hahahalib/capture/webcam/direct_show",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_capture_webcam_direct_show_item.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/direct_show/hahaha_capture_webcam_direct_show_item.cpp",
+      "jsonPath": "hahahalib/capture/webcam/direct_show/hahaha_capture_webcam_direct_show_item.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_webcam_direct_show_item.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/direct_show/hahaha_capture_webcam_direct_show_item.h",
+      "jsonPath": "hahahalib/capture/webcam/direct_show/hahaha_capture_webcam_direct_show_item.h.json"
+    }
+  ]
+}

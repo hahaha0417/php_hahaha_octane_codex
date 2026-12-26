@@ -1,0 +1,37 @@
+{
+  "fileName": "hahahavcllib.h",
+  "relativePath": "hahahavcllib/hahahavcllib.h",
+  "directoryPath": "hahahavcllib",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/hahahavcllib.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/hahahavcllib.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/hahahavcllib.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 23,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 10,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/hahahavcllib.h#L10",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "hahahavcllib",
+      "qualifiedName": "hahahavcllib",
+      "signature": "int hahahavcllib();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/hahahavcllib.h#L14",
+      "children": []
+    }
+  ]
+}

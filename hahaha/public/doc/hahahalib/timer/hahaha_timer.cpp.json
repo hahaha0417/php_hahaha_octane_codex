@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_timer.cpp",
+  "relativePath": "hahahalib/timer/hahaha_timer.cpp",
+  "directoryPath": "hahahalib/timer",
+  "sourceFilePath": "D:/hahahalib/hahahalib/timer/hahaha_timer.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/timer/hahaha_timer.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 105,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer.cpp#L13",
+      "children": []
+    }
+  ]
+}

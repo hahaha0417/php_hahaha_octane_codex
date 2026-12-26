@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_convert_string.h",
+  "relativePath": "hahahalib/convert/hahaha_convert_string.h",
+  "directoryPath": "hahahalib/convert",
+  "sourceFilePath": "D:/hahahalib/hahahalib/convert/hahaha_convert_string.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/convert/hahaha_convert_string.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 36,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 12,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.h#L12",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "ws2s",
+      "qualifiedName": "ws2s",
+      "signature": "std::string ws2s(const std::wstring\u0026 str);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.h#L18",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "s2ws",
+      "qualifiedName": "s2ws",
+      "signature": "std::wstring s2ws(const std::string\u0026 str);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.h#L20",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "utf8_to_wstring",
+      "qualifiedName": "utf8_to_wstring",
+      "signature": "std::wstring utf8_to_wstring(const std::string\u0026 str);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 22,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.h#L22",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "wstring_to_utf8",
+      "qualifiedName": "wstring_to_utf8",
+      "signature": "std::string wstring_to_utf8(const std::wstring\u0026 str);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.h#L24",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_process.h",
+  "relativePath": "hahahalib/process/hahaha_process.h",
+  "directoryPath": "hahahalib/process",
+  "sourceFilePath": "D:/hahahalib/hahahalib/process/hahaha_process.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/process/hahaha_process.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 66,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L15",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_process",
+      "qualifiedName": "hahaha_process",
+      "signature": "class hahaha_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L19",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_process\u0026 hp);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 36,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L36",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_process\u0026\u0026 hp);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 38,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L38",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 41,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L41",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Create",
+      "qualifiedName": "Create",
+      "signature": "int Create(const std::wstring\u0026 command_line);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L44",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Close",
+      "qualifiedName": "Close",
+      "signature": "int Close();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L46",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Terminate",
+      "qualifiedName": "Terminate",
+      "signature": "int Terminate();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 48,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L48",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Wait",
+      "qualifiedName": "Wait",
+      "signature": "hahaha_define_sync Wait(const DWORD\u0026 milliseconds = INFINITE);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 51,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/process/hahaha_process.h#L51",
+      "children": []
+    }
+  ]
+}

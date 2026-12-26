@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_function_image.h",
+  "relativePath": "hahahalib/function/hahaha_function_image.h",
+  "directoryPath": "hahahalib/function",
+  "sourceFilePath": "D:/hahahalib/hahahalib/function/hahaha_function_image.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/function/hahaha_function_image.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 39,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.h#L14",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Bitmap_Load_Bmp",
+      "qualifiedName": "Bitmap_Load_Bmp",
+      "signature": "int Bitmap_Load_Bmp(const std::wstring\u0026 filename, halib_image::image_gray\u0026 image_gray);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.h#L18",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Bitmap_Load_Bmp",
+      "qualifiedName": "Bitmap_Load_Bmp",
+      "signature": "int Bitmap_Load_Bmp(const std::wstring\u0026 filename, halib_image::image_rgb\u0026 image_rgb);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.h#L20",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Bitmap_Save_Bmp",
+      "qualifiedName": "Bitmap_Save_Bmp",
+      "signature": "int Bitmap_Save_Bmp(const std::wstring\u0026 filename, const halib_image::image_gray\u0026 image_gray, const hahaha_define_bitmap_direction\u0026 direction = hahaha_define_bitmap_direction::REVERSE);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 22,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.h#L22",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Bitmap_Save_Bmp",
+      "qualifiedName": "Bitmap_Save_Bmp",
+      "signature": "int Bitmap_Save_Bmp(const std::wstring\u0026 filename, const halib_image::image_rgb\u0026 image_rgb, const hahaha_define_bitmap_direction\u0026 direction = hahaha_define_bitmap_direction::REVERSE);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 25,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/function/hahaha_function_image.h#L25",
+      "children": []
+    }
+  ]
+}

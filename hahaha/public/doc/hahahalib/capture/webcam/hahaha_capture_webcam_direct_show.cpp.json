@@ -1,0 +1,37 @@
+{
+  "fileName": "hahaha_capture_webcam_direct_show.cpp",
+  "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp",
+  "directoryPath": "hahahalib/capture/webcam",
+  "sourceFilePath": "D:/hahahalib/hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 824,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "/\tSetFormat(1920, 1080, GUID subtype)",
+      "rawComment": "/\tSetFormat(1920, 1080, GUID subtype)",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp#L46",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "SUCCEEDED",
+      "qualifiedName": "SUCCEEDED",
+      "signature": "return SUCCEEDED(hr_);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 817,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp#L817",
+      "children": []
+    }
+  ]
+}

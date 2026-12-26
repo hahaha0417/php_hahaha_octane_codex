@@ -1,0 +1,25 @@
+{
+  "fileName": "hahahadumplib.cpp",
+  "relativePath": "hahahadumplib/hahahadumplib.cpp",
+  "directoryPath": "hahahadumplib",
+  "sourceFilePath": "D:/hahahalib/hahahadumplib/hahahadumplib.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahadumplib/hahahadumplib.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahadumplib/hahahadumplib.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 25,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahadumplib/hahahadumplib.cpp#L13",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "name_pipeline",
+  "relativePath": "hahahalib/name_pipeline",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_name_pipeline.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/name_pipeline/hahaha_name_pipeline.cpp",
+      "jsonPath": "hahahalib/name_pipeline/hahaha_name_pipeline.cpp.json"
+    },
+    {
+      "name": "hahaha_name_pipeline.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/name_pipeline/hahaha_name_pipeline.h",
+      "jsonPath": "hahahalib/name_pipeline/hahaha_name_pipeline.h.json"
+    }
+  ]
+}

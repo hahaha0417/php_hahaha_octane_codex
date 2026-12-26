@@ -1,0 +1,19 @@
+{
+  "name": "resize",
+  "relativePath": "hahahalib/define/image_process/resize",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_image_process_resize.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/resize/hahaha_define_image_process_resize.cpp",
+      "jsonPath": "hahahalib/define/image_process/resize/hahaha_define_image_process_resize.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_process_resize.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/resize/hahaha_define_image_process_resize.h",
+      "jsonPath": "hahahalib/define/image_process/resize/hahaha_define_image_process_resize.h.json"
+    }
+  ]
+}

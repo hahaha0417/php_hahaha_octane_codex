@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_define_shape_rectangle_control_point.h",
+  "relativePath": "hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h",
+  "directoryPath": "hahahalib/define/shape",
+  "sourceFilePath": "D:/hahahalib/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 60,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h#L11",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_shape_rectangle_control_point",
+      "qualifiedName": "hahaha_define_shape_rectangle_control_point",
+      "signature": "enum class hahaha_define_shape_rectangle_control_point",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h#L14",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def",
+      "qualifiedName": "halib_def",
+      "signature": "namespace halib_def",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h#L42",
+      "children": []
+    }
+  ]
+}

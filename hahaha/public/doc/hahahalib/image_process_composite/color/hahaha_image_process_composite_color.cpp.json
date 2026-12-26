@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_image_process_composite_color.cpp",
+  "relativePath": "hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp",
+  "directoryPath": "hahahalib/image_process_composite/color",
+  "sourceFilePath": "D:/hahahalib/hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 50,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp#L13",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process_composite",
+      "qualifiedName": "image_process_composite",
+      "signature": "namespace image_process_composite",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp#L19",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "color",
+      "qualifiedName": "color",
+      "signature": "namespace color",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp#L23",
+      "children": []
+    }
+  ]
+}

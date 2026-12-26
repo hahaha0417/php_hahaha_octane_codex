@@ -1,0 +1,109 @@
+{
+  "fileName": "hahaha_timer_high_precision.h",
+  "relativePath": "hahahalib/timer/hahaha_timer_high_precision.h",
+  "directoryPath": "hahahalib/timer",
+  "sourceFilePath": "D:/hahahalib/hahahalib/timer/hahaha_timer_high_precision.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/timer/hahaha_timer_high_precision.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 60,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L11",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_timer_high_precision",
+      "qualifiedName": "hahaha_timer_high_precision",
+      "signature": "class hahaha_timer_high_precision",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 16,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L16",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_timer_high_precision\u0026 hthp);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 33,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L33",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_timer_high_precision\u0026\u0026 hthp) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 35,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L35",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 38,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L38",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Start",
+      "qualifiedName": "Start",
+      "signature": "int Start();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "End",
+      "qualifiedName": "End",
+      "signature": "int End();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Time",
+      "qualifiedName": "Time",
+      "signature": "double Time();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/timer/hahaha_timer_high_precision.h#L44",
+      "children": []
+    }
+  ]
+}

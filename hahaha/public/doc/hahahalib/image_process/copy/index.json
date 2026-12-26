@@ -1,0 +1,19 @@
+{
+  "name": "copy",
+  "relativePath": "hahahalib/image_process/copy",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_image_process_copy.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/copy/hahaha_image_process_copy.cpp",
+      "jsonPath": "hahahalib/image_process/copy/hahaha_image_process_copy.cpp.json"
+    },
+    {
+      "name": "hahaha_image_process_copy.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/copy/hahaha_image_process_copy.h",
+      "jsonPath": "hahahalib/image_process/copy/hahaha_image_process_copy.h.json"
+    }
+  ]
+}

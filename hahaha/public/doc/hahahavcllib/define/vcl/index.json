@@ -1,0 +1,19 @@
+{
+  "name": "vcl",
+  "relativePath": "hahahavcllib/define/vcl",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_vcl_field.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/vcl/hahaha_define_vcl_field.cpp",
+      "jsonPath": "hahahavcllib/define/vcl/hahaha_define_vcl_field.cpp.json"
+    },
+    {
+      "name": "hahaha_define_vcl_field.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/vcl/hahaha_define_vcl_field.h",
+      "jsonPath": "hahahavcllib/define/vcl/hahaha_define_vcl_field.h.json"
+    }
+  ]
+}

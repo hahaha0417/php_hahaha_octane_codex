@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_define_bitmap.h",
+  "relativePath": "hahahalib/define/bitmap/hahaha_define_bitmap.h",
+  "directoryPath": "hahahalib/define/bitmap",
+  "sourceFilePath": "D:/hahahalib/hahahalib/define/bitmap/hahaha_define_bitmap.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/bitmap/hahaha_define_bitmap.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/define/bitmap/hahaha_define_bitmap.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 53,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/bitmap/hahaha_define_bitmap.h#L11",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_bitmap_direction",
+      "qualifiedName": "hahaha_define_bitmap_direction",
+      "signature": "enum class hahaha_define_bitmap_direction",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/bitmap/hahaha_define_bitmap.h#L14",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def",
+      "qualifiedName": "halib_def",
+      "signature": "namespace halib_def",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 35,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/bitmap/hahaha_define_bitmap.h#L35",
+      "children": []
+    }
+  ]
+}

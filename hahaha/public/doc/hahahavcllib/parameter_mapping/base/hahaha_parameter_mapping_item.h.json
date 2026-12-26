@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_parameter_mapping_item.h",
+  "relativePath": "hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h",
+  "directoryPath": "hahahavcllib/parameter_mapping/base",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 79,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h#L18",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_parameter_mapping_item",
+      "qualifiedName": "hahaha_parameter_mapping_item",
+      "signature": "class hahaha_parameter_mapping_item",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 22,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h#L22",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_parameter_mapping_item\u0026 hpmi);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 49,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h#L49",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_parameter_mapping_item\u0026\u0026 hpmi) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 51,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h#L51",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 54,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/parameter_mapping/base/hahaha_parameter_mapping_item.h#L54",
+      "children": []
+    }
+  ]
+}

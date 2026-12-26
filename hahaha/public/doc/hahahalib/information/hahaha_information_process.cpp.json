@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_information_process.cpp",
+  "relativePath": "hahahalib/information/hahaha_information_process.cpp",
+  "directoryPath": "hahahalib/information",
+  "sourceFilePath": "D:/hahahalib/hahahalib/information/hahaha_information_process.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/information/hahaha_information_process.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 163,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.cpp#L20",
+      "children": []
+    }
+  ]
+}

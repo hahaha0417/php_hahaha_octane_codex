@@ -1,0 +1,85 @@
+{
+  "name": "define",
+  "relativePath": "hahahalib/define",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "bitmap",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/bitmap",
+      "jsonPath": "hahahalib/define/bitmap/index.json"
+    },
+    {
+      "name": "dshow",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/dshow",
+      "jsonPath": "hahahalib/define/dshow/index.json"
+    },
+    {
+      "name": "image_process",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/image_process",
+      "jsonPath": "hahahalib/define/image_process/index.json"
+    },
+    {
+      "name": "shape",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/shape",
+      "jsonPath": "hahahalib/define/shape/index.json"
+    },
+    {
+      "name": "xml",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/xml",
+      "jsonPath": "hahahalib/define/xml/index.json"
+    },
+    {
+      "name": "hahaha_define_com.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_com.cpp",
+      "jsonPath": "hahahalib/define/hahaha_define_com.cpp.json"
+    },
+    {
+      "name": "hahaha_define_com.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_com.h",
+      "jsonPath": "hahahalib/define/hahaha_define_com.h.json"
+    },
+    {
+      "name": "hahaha_define_result.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_result.cpp",
+      "jsonPath": "hahahalib/define/hahaha_define_result.cpp.json"
+    },
+    {
+      "name": "hahaha_define_result.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_result.h",
+      "jsonPath": "hahahalib/define/hahaha_define_result.h.json"
+    },
+    {
+      "name": "hahaha_define_sync.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_sync.cpp",
+      "jsonPath": "hahahalib/define/hahaha_define_sync.cpp.json"
+    },
+    {
+      "name": "hahaha_define_sync.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_sync.h",
+      "jsonPath": "hahahalib/define/hahaha_define_sync.h.json"
+    },
+    {
+      "name": "hahaha_define_type_variable.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_type_variable.cpp",
+      "jsonPath": "hahahalib/define/hahaha_define_type_variable.cpp.json"
+    },
+    {
+      "name": "hahaha_define_type_variable.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/hahaha_define_type_variable.h",
+      "jsonPath": "hahahalib/define/hahaha_define_type_variable.h.json"
+    }
+  ]
+}

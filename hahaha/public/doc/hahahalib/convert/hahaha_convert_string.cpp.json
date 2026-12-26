@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_convert_string.cpp",
+  "relativePath": "hahahalib/convert/hahaha_convert_string.cpp",
+  "directoryPath": "hahahalib/convert",
+  "sourceFilePath": "D:/hahahalib/hahahalib/convert/hahaha_convert_string.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/convert/hahaha_convert_string.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 104,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.cpp#L21",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "narrow_size",
+      "qualifiedName": "narrow_size",
+      "signature": "inline int narrow_size(size_t n) {",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 79,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.cpp#L79",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "out",
+      "qualifiedName": "out",
+      "signature": "std::string out(needed, \u0027\\0\u0027);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 91,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/convert/hahaha_convert_string.cpp#L91",
+      "children": []
+    }
+  ]
+}

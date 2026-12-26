@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_parameter_deal_xml_mapping.cpp",
+  "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.cpp",
+  "directoryPath": "hahahalib/parameter_deal/xml",
+  "sourceFilePath": "D:/hahahalib/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 178,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 16,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.cpp#L16",
+      "children": []
+    }
+  ]
+}

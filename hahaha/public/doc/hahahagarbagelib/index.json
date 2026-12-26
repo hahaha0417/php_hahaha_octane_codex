@@ -1,0 +1,19 @@
+{
+  "name": "hahahagarbagelib",
+  "relativePath": "hahahagarbagelib",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahahagarbagelib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahagarbagelib/hahahagarbagelib.cpp",
+      "jsonPath": "hahahagarbagelib/hahahagarbagelib.cpp.json"
+    },
+    {
+      "name": "hahahagarbagelib.h",
+      "nodeType": "file",
+      "relativePath": "hahahagarbagelib/hahahagarbagelib.h",
+      "jsonPath": "hahahagarbagelib/hahahagarbagelib.h.json"
+    }
+  ]
+}

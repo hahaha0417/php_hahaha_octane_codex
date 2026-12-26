@@ -1,0 +1,19 @@
+{
+  "name": "monitor",
+  "relativePath": "hahahalib/information/monitor",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_information_monitor_item.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/monitor/hahaha_information_monitor_item.cpp",
+      "jsonPath": "hahahalib/information/monitor/hahaha_information_monitor_item.cpp.json"
+    },
+    {
+      "name": "hahaha_information_monitor_item.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/monitor/hahaha_information_monitor_item.h",
+      "jsonPath": "hahahalib/information/monitor/hahaha_information_monitor_item.h.json"
+    }
+  ]
+}

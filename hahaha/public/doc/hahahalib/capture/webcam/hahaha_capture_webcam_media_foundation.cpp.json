@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_capture_webcam_media_foundation.cpp",
+  "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp",
+  "directoryPath": "hahahalib/capture/webcam",
+  "sourceFilePath": "D:/hahahalib/hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 502,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "/\tcapture_webcam_media_foundation_.Flip_ = true;",
+      "rawComment": "/\tcapture_webcam_media_foundation_.Flip_ = true;\r\n/ \u6578\u5F35\u5F8C\u756B\u9762\u624D\u6703\u51FA\u4F86\uFF0C\u4E00\u958B\u59CB\u53EF\u80FD\u9084\u5728\u6E96\u5099",
+      "accessModifier": "public",
+      "lineNumber": 47,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp#L47",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "bitmap_temp_",
+      "qualifiedName": "bitmap_temp_",
+      "signature": "hahahalib::bitmap_ptr_yuv422 bitmap_temp_(p_data_);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 339,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp#L339",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "bitmap_temp_",
+      "qualifiedName": "bitmap_temp_",
+      "signature": "hahahalib::bitmap_ptr_yuv422 bitmap_temp_(p_data_);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 373,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp#L373",
+      "children": []
+    }
+  ]
+}

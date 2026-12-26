@@ -1,0 +1,19 @@
+{
+  "name": "process",
+  "relativePath": "hahahalib/information/process",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_information_process_item.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/process/hahaha_information_process_item.cpp",
+      "jsonPath": "hahahalib/information/process/hahaha_information_process_item.cpp.json"
+    },
+    {
+      "name": "hahaha_information_process_item.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/process/hahaha_information_process_item.h",
+      "jsonPath": "hahahalib/information/process/hahaha_information_process_item.h.json"
+    }
+  ]
+}

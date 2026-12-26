@@ -1,0 +1,61 @@
+{
+  "fileName": "hahaha_define_vcl_event.h",
+  "relativePath": "hahahavcllib/define/hahaha_define_vcl_event.h",
+  "directoryPath": "hahahavcllib/define",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/define/hahaha_define_vcl_event.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/hahaha_define_vcl_event.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/define/hahaha_define_vcl_event.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 461,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/hahaha_define_vcl_event.h#L19",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "vcl",
+      "qualifiedName": "vcl",
+      "signature": "namespace vcl",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/hahaha_define_vcl_event.h#L24",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "event",
+      "qualifiedName": "event",
+      "signature": "namespace event",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 29,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/hahaha_define_vcl_event.h#L29",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "hadef",
+      "qualifiedName": "hadef",
+      "signature": "namespace hadef",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 443,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/hahaha_define_vcl_event.h#L443",
+      "children": []
+    }
+  ]
+}

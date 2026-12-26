@@ -1,0 +1,85 @@
+{
+  "fileName": "hahaha_bitmap.h",
+  "relativePath": "hahahalib/bitmap/base/hahaha_bitmap.h",
+  "directoryPath": "hahahalib/bitmap/base",
+  "sourceFilePath": "D:/hahahalib/hahahalib/bitmap/base/hahaha_bitmap.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/base/hahaha_bitmap.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/bitmap/base/hahaha_bitmap.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 100,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/base/hahaha_bitmap.h#L15",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_bitmap",
+      "qualifiedName": "hahaha_bitmap",
+      "signature": "class hahaha_bitmap",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/base/hahaha_bitmap.h#L21",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_bitmap\u0026 hb);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 38,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/base/hahaha_bitmap.h#L38",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_bitmap\u0026\u0026 hb) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/base/hahaha_bitmap.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "virtual int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 43,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/base/hahaha_bitmap.h#L43",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib",
+      "qualifiedName": "halib",
+      "signature": "namespace halib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 71,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/bitmap/base/hahaha_bitmap.h#L71",
+      "children": []
+    }
+  ]
+}

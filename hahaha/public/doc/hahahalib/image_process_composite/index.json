@@ -1,0 +1,13 @@
+{
+  "name": "image_process_composite",
+  "relativePath": "hahahalib/image_process_composite",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "color",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process_composite/color",
+      "jsonPath": "hahahalib/image_process_composite/color/index.json"
+    }
+  ]
+}

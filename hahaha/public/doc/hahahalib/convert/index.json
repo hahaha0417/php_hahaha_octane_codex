@@ -1,0 +1,19 @@
+{
+  "name": "convert",
+  "relativePath": "hahahalib/convert",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_convert_string.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/convert/hahaha_convert_string.cpp",
+      "jsonPath": "hahahalib/convert/hahaha_convert_string.cpp.json"
+    },
+    {
+      "name": "hahaha_convert_string.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/convert/hahaha_convert_string.h",
+      "jsonPath": "hahahalib/convert/hahaha_convert_string.h.json"
+    }
+  ]
+}

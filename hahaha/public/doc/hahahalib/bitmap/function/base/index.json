@@ -1,0 +1,19 @@
+{
+  "name": "base",
+  "relativePath": "hahahalib/bitmap/function/base",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_bitmap_function_bitmap.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp",
+      "jsonPath": "hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.cpp.json"
+    },
+    {
+      "name": "hahaha_bitmap_function_bitmap.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.h",
+      "jsonPath": "hahahalib/bitmap/function/base/hahaha_bitmap_function_bitmap.h.json"
+    }
+  ]
+}

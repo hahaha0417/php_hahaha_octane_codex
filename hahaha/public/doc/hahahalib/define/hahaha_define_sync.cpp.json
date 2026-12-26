@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_define_sync.cpp",
+  "relativePath": "hahahalib/define/hahaha_define_sync.cpp",
+  "directoryPath": "hahahalib/define",
+  "sourceFilePath": "D:/hahahalib/hahahalib/define/hahaha_define_sync.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/hahaha_define_sync.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/define/hahaha_define_sync.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 27,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/hahaha_define_sync.cpp#L11",
+      "children": []
+    }
+  ]
+}

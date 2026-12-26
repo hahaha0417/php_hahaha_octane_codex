@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_parameter_deal_ini_node.cpp",
+  "relativePath": "hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_node.cpp",
+  "directoryPath": "hahahalib/parameter_deal/ini",
+  "sourceFilePath": "D:/hahahalib/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_node.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_node.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_node.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 106,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_node.cpp#L11",
+      "children": []
+    }
+  ]
+}

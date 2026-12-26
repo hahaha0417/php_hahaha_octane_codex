@@ -1,0 +1,217 @@
+{
+  "name": "hahahalib",
+  "relativePath": "hahahalib",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "bitmap",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/bitmap",
+      "jsonPath": "hahahalib/bitmap/index.json"
+    },
+    {
+      "name": "capture",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/capture",
+      "jsonPath": "hahahalib/capture/index.json"
+    },
+    {
+      "name": "convert",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/convert",
+      "jsonPath": "hahahalib/convert/index.json"
+    },
+    {
+      "name": "define",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define",
+      "jsonPath": "hahahalib/define/index.json"
+    },
+    {
+      "name": "empty",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/empty",
+      "jsonPath": "hahahalib/empty/index.json"
+    },
+    {
+      "name": "file",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/file",
+      "jsonPath": "hahahalib/file/index.json"
+    },
+    {
+      "name": "function",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/function",
+      "jsonPath": "hahahalib/function/index.json"
+    },
+    {
+      "name": "image_process",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process",
+      "jsonPath": "hahahalib/image_process/index.json"
+    },
+    {
+      "name": "image_process_composite",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process_composite",
+      "jsonPath": "hahahalib/image_process_composite/index.json"
+    },
+    {
+      "name": "information",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/information",
+      "jsonPath": "hahahalib/information/index.json"
+    },
+    {
+      "name": "ini",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/ini",
+      "jsonPath": "hahahalib/ini/index.json"
+    },
+    {
+      "name": "lock",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/lock",
+      "jsonPath": "hahahalib/lock/index.json"
+    },
+    {
+      "name": "memory_mapping",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/memory_mapping",
+      "jsonPath": "hahahalib/memory_mapping/index.json"
+    },
+    {
+      "name": "name_pipeline",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/name_pipeline",
+      "jsonPath": "hahahalib/name_pipeline/index.json"
+    },
+    {
+      "name": "parameter_deal",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/parameter_deal",
+      "jsonPath": "hahahalib/parameter_deal/index.json"
+    },
+    {
+      "name": "pipeline",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/pipeline",
+      "jsonPath": "hahahalib/pipeline/index.json"
+    },
+    {
+      "name": "process",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/process",
+      "jsonPath": "hahahalib/process/index.json"
+    },
+    {
+      "name": "rs232",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/rs232",
+      "jsonPath": "hahahalib/rs232/index.json"
+    },
+    {
+      "name": "shape",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/shape",
+      "jsonPath": "hahahalib/shape/index.json"
+    },
+    {
+      "name": "thread",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/thread",
+      "jsonPath": "hahahalib/thread/index.json"
+    },
+    {
+      "name": "thread_pool",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/thread_pool",
+      "jsonPath": "hahahalib/thread_pool/index.json"
+    },
+    {
+      "name": "timer",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/timer",
+      "jsonPath": "hahahalib/timer/index.json"
+    },
+    {
+      "name": "token",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/token",
+      "jsonPath": "hahahalib/token/index.json"
+    },
+    {
+      "name": "ui",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/ui",
+      "jsonPath": "hahahalib/ui/index.json"
+    },
+    {
+      "name": "xml",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/xml",
+      "jsonPath": "hahahalib/xml/index.json"
+    },
+    {
+      "name": "f_lib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/f_lib.cpp",
+      "jsonPath": "hahahalib/f_lib.cpp.json"
+    },
+    {
+      "name": "f_lib.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/f_lib.h",
+      "jsonPath": "hahahalib/f_lib.h.json"
+    },
+    {
+      "name": "hahahalib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/hahahalib.cpp",
+      "jsonPath": "hahahalib/hahahalib.cpp.json"
+    },
+    {
+      "name": "hahahalib.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/hahahalib.h",
+      "jsonPath": "hahahalib/hahahalib.h.json"
+    },
+    {
+      "name": "halib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/halib.cpp",
+      "jsonPath": "hahahalib/halib.cpp.json"
+    },
+    {
+      "name": "halib.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/halib.h",
+      "jsonPath": "hahahalib/halib.h.json"
+    },
+    {
+      "name": "include_all.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/include_all.cpp",
+      "jsonPath": "hahahalib/include_all.cpp.json"
+    },
+    {
+      "name": "include_all.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/include_all.h",
+      "jsonPath": "hahahalib/include_all.h.json"
+    },
+    {
+      "name": "s_lib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/s_lib.cpp",
+      "jsonPath": "hahahalib/s_lib.cpp.json"
+    },
+    {
+      "name": "s_lib.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/s_lib.h",
+      "jsonPath": "hahahalib/s_lib.h.json"
+    }
+  ]
+}

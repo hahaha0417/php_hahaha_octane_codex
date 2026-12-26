@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_shape_function_point.h",
+  "relativePath": "hahahalib/shape/function/hahaha_shape_function_point.h",
+  "directoryPath": "hahahalib/shape/function",
+  "sourceFilePath": "D:/hahahalib/hahahalib/shape/function/hahaha_shape_function_point.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_point.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/shape/function/hahaha_shape_function_point.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 64,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_point.h#L14",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "shape",
+      "qualifiedName": "shape",
+      "signature": "namespace shape",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_point.h#L20",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_shape_function_point",
+      "qualifiedName": "hahaha_shape_function_point",
+      "signature": "class hahaha_shape_function_point",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_point.h#L24",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Center_Roi",
+      "qualifiedName": "Center_Roi",
+      "signature": "static hahahalib::hahaha_roi\u003CT\u003E Center_Roi(const hahahalib::hahaha_point\u003CT\u003E\u0026 center, int length);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 30,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_point.h#L30",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_shape",
+      "qualifiedName": "halib_shape",
+      "signature": "namespace halib_shape",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 48,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_point.h#L48",
+      "children": []
+    }
+  ]
+}

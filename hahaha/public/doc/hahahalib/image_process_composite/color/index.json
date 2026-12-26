@@ -1,0 +1,19 @@
+{
+  "name": "color",
+  "relativePath": "hahahalib/image_process_composite/color",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_image_process_composite_color.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp",
+      "jsonPath": "hahahalib/image_process_composite/color/hahaha_image_process_composite_color.cpp.json"
+    },
+    {
+      "name": "hahaha_image_process_composite_color.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process_composite/color/hahaha_image_process_composite_color.h",
+      "jsonPath": "hahahalib/image_process_composite/color/hahaha_image_process_composite_color.h.json"
+    }
+  ]
+}

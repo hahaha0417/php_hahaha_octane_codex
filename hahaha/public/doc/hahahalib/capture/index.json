@@ -1,0 +1,25 @@
+{
+  "name": "capture",
+  "relativePath": "hahahalib/capture",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "desktop",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/capture/desktop",
+      "jsonPath": "hahahalib/capture/desktop/index.json"
+    },
+    {
+      "name": "form",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/capture/form",
+      "jsonPath": "hahahalib/capture/form/index.json"
+    },
+    {
+      "name": "webcam",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/capture/webcam",
+      "jsonPath": "hahahalib/capture/webcam/index.json"
+    }
+  ]
+}

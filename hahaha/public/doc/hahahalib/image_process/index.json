@@ -1,0 +1,49 @@
+{
+  "name": "image_process",
+  "relativePath": "hahahalib/image_process",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "alpha",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process/alpha",
+      "jsonPath": "hahahalib/image_process/alpha/index.json"
+    },
+    {
+      "name": "color",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process/color",
+      "jsonPath": "hahahalib/image_process/color/index.json"
+    },
+    {
+      "name": "copy",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process/copy",
+      "jsonPath": "hahahalib/image_process/copy/index.json"
+    },
+    {
+      "name": "resize",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process/resize",
+      "jsonPath": "hahahalib/image_process/resize/index.json"
+    },
+    {
+      "name": "rotate",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process/rotate",
+      "jsonPath": "hahahalib/image_process/rotate/index.json"
+    },
+    {
+      "name": "set",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process/set",
+      "jsonPath": "hahahalib/image_process/set/index.json"
+    },
+    {
+      "name": "wrap_affine",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/image_process/wrap_affine",
+      "jsonPath": "hahahalib/image_process/wrap_affine/index.json"
+    }
+  ]
+}

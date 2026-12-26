@@ -1,0 +1,37 @@
+{
+  "fileName": "hahaha_thread_pool_time_set_event_timer.cpp",
+  "relativePath": "hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.cpp",
+  "directoryPath": "hahahalib/thread_pool",
+  "sourceFilePath": "D:/hahahalib/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 135,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 12,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.cpp#L12",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Create",
+      "qualifiedName": "Create",
+      "signature": "return Create(due_timer, period);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 117,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/thread_pool/hahaha_thread_pool_time_set_event_timer.cpp#L117",
+      "children": []
+    }
+  ]
+}

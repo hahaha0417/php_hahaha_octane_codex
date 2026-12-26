@@ -1,0 +1,97 @@
+{
+  "fileName": "hahaha_information_webcam.h",
+  "relativePath": "hahahalib/information/hahaha_information_webcam.h",
+  "directoryPath": "hahahalib/information",
+  "sourceFilePath": "D:/hahahalib/hahahalib/information/hahaha_information_webcam.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/information/hahaha_information_webcam.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 65,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h#L17",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_information_webcam_item",
+      "qualifiedName": "hahaha_information_webcam_item",
+      "signature": "class hahaha_information_webcam_item;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h#L20",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_information_webcam",
+      "qualifiedName": "hahaha_information_webcam",
+      "signature": "class hahaha_information_webcam",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 22,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h#L22",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_information_webcam\u0026 hiw);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 39,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h#L39",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_information_webcam\u0026\u0026 hiw) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 41,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h#L41",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h#L44",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Get_All",
+      "qualifiedName": "Get_All",
+      "signature": "int Get_All();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 48,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_webcam.h#L48",
+      "children": []
+    }
+  ]
+}

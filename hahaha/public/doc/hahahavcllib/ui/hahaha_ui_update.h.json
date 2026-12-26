@@ -1,0 +1,61 @@
+{
+  "fileName": "hahaha_ui_update.h",
+  "relativePath": "hahahavcllib/ui/hahaha_ui_update.h",
+  "directoryPath": "hahahavcllib/ui",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/ui/hahaha_ui_update.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/ui/hahaha_ui_update.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/ui/hahaha_ui_update.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 66,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/ui/hahaha_ui_update.h#L14",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_ui_update",
+      "qualifiedName": "hahaha_ui_update",
+      "signature": "class hahaha_ui_update",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/ui/hahaha_ui_update.h#L18",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib",
+      "qualifiedName": "halib",
+      "signature": "namespace halib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/ui/hahaha_ui_update.h#L46",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "ui",
+      "qualifiedName": "ui",
+      "signature": "namespace ui",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 51,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/ui/hahaha_ui_update.h#L51",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_capture_form_gdi.h",
+  "relativePath": "hahahalib/capture/form/hahaha_capture_form_gdi.h",
+  "directoryPath": "hahahalib/capture/form",
+  "sourceFilePath": "D:/hahahalib/hahahalib/capture/form/hahaha_capture_form_gdi.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/capture/form/hahaha_capture_form_gdi.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 85,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L18",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_capture_form_gdi",
+      "qualifiedName": "hahaha_capture_form_gdi",
+      "signature": "class hahaha_capture_form_gdi",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 22,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L22",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_capture_form_gdi\u0026 hcfg);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_capture_form_gdi\u0026\u0026 hcfg) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L46",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Open",
+      "qualifiedName": "Open",
+      "signature": "int Open(HWND hwnd /* \u76EE\u6A19\u8996\u7A97\u7684 Windows Handle\u3002 */);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 50,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L50",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Grab",
+      "qualifiedName": "Grab",
+      "signature": "int Grab();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 53,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L53",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Grab",
+      "qualifiedName": "Grab",
+      "signature": "int Grab(const halib::roi\u0026 roi /* \u8981\u8655\u7406\u7684\u5340\u57DF\u7BC4\u570D\u3002 */);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 55,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L55",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Close",
+      "qualifiedName": "Close",
+      "signature": "void Close();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 58,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_gdi.h#L58",
+      "children": []
+    }
+  ]
+}

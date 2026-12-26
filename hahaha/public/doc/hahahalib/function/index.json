@@ -1,0 +1,37 @@
+{
+  "name": "function",
+  "relativePath": "hahahalib/function",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "bitmap",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/function/bitmap",
+      "jsonPath": "hahahalib/function/bitmap/index.json"
+    },
+    {
+      "name": "hahaha_function_image.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/function/hahaha_function_image.cpp",
+      "jsonPath": "hahahalib/function/hahaha_function_image.cpp.json"
+    },
+    {
+      "name": "hahaha_function_image.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/function/hahaha_function_image.h",
+      "jsonPath": "hahahalib/function/hahaha_function_image.h.json"
+    },
+    {
+      "name": "hahaha_function_vector.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/function/hahaha_function_vector.cpp",
+      "jsonPath": "hahahalib/function/hahaha_function_vector.cpp.json"
+    },
+    {
+      "name": "hahaha_function_vector.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/function/hahaha_function_vector.h",
+      "jsonPath": "hahahalib/function/hahaha_function_vector.h.json"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "fileName": "f_lib.h",
+  "relativePath": "hahahalib/f_lib.h",
+  "directoryPath": "hahahalib",
+  "sourceFilePath": "D:/hahahalib/hahahalib/f_lib.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/f_lib.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/f_lib.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 58,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/f_lib.h#L18",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "function",
+      "qualifiedName": "function",
+      "signature": "namespace function",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/f_lib.h#L23",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "bitmap",
+      "qualifiedName": "bitmap",
+      "signature": "namespace bitmap",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 27,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/f_lib.h#L27",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_function_bitmap_bmp",
+      "qualifiedName": "hahaha_function_bitmap_bmp",
+      "signature": "class hahaha_function_bitmap_bmp;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 30,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/f_lib.h#L30",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "f_lib",
+      "qualifiedName": "f_lib",
+      "signature": "namespace f_lib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/f_lib.h#L46",
+      "children": []
+    }
+  ]
+}

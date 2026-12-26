@@ -1,0 +1,19 @@
+{
+  "name": "rs232",
+  "relativePath": "hahahalib/rs232",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_rs232.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/rs232/hahaha_rs232.cpp",
+      "jsonPath": "hahahalib/rs232/hahaha_rs232.cpp.json"
+    },
+    {
+      "name": "hahaha_rs232.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/rs232/hahaha_rs232.h",
+      "jsonPath": "hahahalib/rs232/hahaha_rs232.h.json"
+    }
+  ]
+}

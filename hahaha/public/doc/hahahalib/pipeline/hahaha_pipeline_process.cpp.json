@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_pipeline_process.cpp",
+  "relativePath": "hahahalib/pipeline/hahaha_pipeline_process.cpp",
+  "directoryPath": "hahahalib/pipeline",
+  "sourceFilePath": "D:/hahahalib/hahahalib/pipeline/hahaha_pipeline_process.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/pipeline/hahaha_pipeline_process.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/pipeline/hahaha_pipeline_process.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 328,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/pipeline/hahaha_pipeline_process.cpp#L13",
+      "children": []
+    }
+  ]
+}

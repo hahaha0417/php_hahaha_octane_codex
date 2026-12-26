@@ -1,0 +1,13 @@
+{
+  "name": "function",
+  "relativePath": "hahahalib/bitmap/function",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "base",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/bitmap/function/base",
+      "jsonPath": "hahahalib/bitmap/function/base/index.json"
+    }
+  ]
+}

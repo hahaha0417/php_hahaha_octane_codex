@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_capture_desktop_desktop_duplication.h",
+  "relativePath": "hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h",
+  "directoryPath": "hahahalib/capture/desktop",
+  "sourceFilePath": "D:/hahahalib/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 76,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L17",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_capture_desktop_desktop_duplication",
+      "qualifiedName": "hahaha_capture_desktop_desktop_duplication",
+      "signature": "class hahaha_capture_desktop_desktop_duplication",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L20",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_capture_desktop_desktop_duplication\u0026\u0026 hcddd) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 37,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L37",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 41,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L41",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "List_Monitors",
+      "qualifiedName": "List_Monitors",
+      "signature": "int List_Monitors(std::vector\u003Cstd::wstring\u003E\u0026 list);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L44",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Open",
+      "qualifiedName": "Open",
+      "signature": "int Open(int monitor_index);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L46",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Grab",
+      "qualifiedName": "Grab",
+      "signature": "int Grab();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 49,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L49",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Grab",
+      "qualifiedName": "Grab",
+      "signature": "int Grab(const halib::roi\u0026 roi /* \u8981\u8655\u7406\u7684\u5340\u57DF\u7BC4\u570D\u3002 */);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 51,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L51",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Close",
+      "qualifiedName": "Close",
+      "signature": "void Close();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 54,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h#L54",
+      "children": []
+    }
+  ]
+}

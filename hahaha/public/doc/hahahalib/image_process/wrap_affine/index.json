@@ -1,0 +1,31 @@
+{
+  "name": "wrap_affine",
+  "relativePath": "hahahalib/image_process/wrap_affine",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_image_process_wrap_affine.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp",
+      "jsonPath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.cpp.json"
+    },
+    {
+      "name": "hahaha_image_process_wrap_affine.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.h",
+      "jsonPath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine.h.json"
+    },
+    {
+      "name": "hahaha_image_process_wrap_affine_rotate.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.cpp",
+      "jsonPath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.cpp.json"
+    },
+    {
+      "name": "hahaha_image_process_wrap_affine_rotate.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h",
+      "jsonPath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h.json"
+    }
+  ]
+}

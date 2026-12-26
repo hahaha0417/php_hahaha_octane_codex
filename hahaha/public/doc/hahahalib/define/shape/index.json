@@ -1,0 +1,19 @@
+{
+  "name": "shape",
+  "relativePath": "hahahalib/define/shape",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_shape_rectangle_control_point.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.cpp",
+      "jsonPath": "hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.cpp.json"
+    },
+    {
+      "name": "hahaha_define_shape_rectangle_control_point.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h",
+      "jsonPath": "hahahalib/define/shape/hahaha_define_shape_rectangle_control_point.h.json"
+    }
+  ]
+}

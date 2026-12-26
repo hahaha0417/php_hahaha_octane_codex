@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_define_image_process_rotate.h",
+  "relativePath": "hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h",
+  "directoryPath": "hahahalib/define/image_process/rotate",
+  "sourceFilePath": "D:/hahahalib/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 68,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h#L11",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h#L15",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "rotate",
+      "qualifiedName": "rotate",
+      "signature": "namespace rotate",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h#L20",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_image_process_rotate",
+      "qualifiedName": "hahaha_define_image_process_rotate",
+      "signature": "enum class hahaha_define_image_process_rotate",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h#L24",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def_image",
+      "qualifiedName": "halib_def_image",
+      "signature": "namespace halib_def_image",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 51,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h#L51",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_parameter_deal_ini_item.h",
+  "relativePath": "hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h",
+  "directoryPath": "hahahalib/parameter_deal/ini",
+  "sourceFilePath": "D:/hahahalib/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 66,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h#L15",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_parameter_deal_ini_item",
+      "qualifiedName": "hahaha_parameter_deal_ini_item",
+      "signature": "class hahaha_parameter_deal_ini_item",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 19,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h#L19",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_parameter_deal_ini_item\u0026 hpdii);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 43,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h#L43",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_parameter_deal_ini_item\u0026\u0026 hpdii) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 45,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h#L45",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 48,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/parameter_deal/ini/hahaha_parameter_deal_ini_item.h#L48",
+      "children": []
+    }
+  ]
+}

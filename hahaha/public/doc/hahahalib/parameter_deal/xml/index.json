@@ -1,0 +1,55 @@
+{
+  "name": "xml",
+  "relativePath": "hahahalib/parameter_deal/xml",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_parameter_deal_xml_attribute.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_attribute.cpp",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_attribute.cpp.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml_attribute.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_attribute.h",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_attribute.h.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml_item.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_item.cpp",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_item.cpp.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml_item.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_item.h",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_item.h.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml_mapping.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.cpp",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.cpp.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml_mapping.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.h",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_mapping.h.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml_node.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.cpp",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.cpp.json"
+    },
+    {
+      "name": "hahaha_parameter_deal_xml_node.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h",
+      "jsonPath": "hahahalib/parameter_deal/xml/hahaha_parameter_deal_xml_node.h.json"
+    }
+  ]
+}

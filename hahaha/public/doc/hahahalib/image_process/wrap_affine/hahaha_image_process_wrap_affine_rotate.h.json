@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_image_process_wrap_affine_rotate.h",
+  "relativePath": "hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h",
+  "directoryPath": "hahahalib/image_process/wrap_affine",
+  "sourceFilePath": "D:/hahahalib/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 465,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 17,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h#L17",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h#L23",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "warp_affine",
+      "qualifiedName": "warp_affine",
+      "signature": "namespace warp_affine",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 28,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h#L28",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_process_warp_affine_rotate",
+      "qualifiedName": "hahaha_image_process_warp_affine_rotate",
+      "signature": "class hahaha_image_process_warp_affine_rotate",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 35,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h#L35",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_image",
+      "qualifiedName": "halib_image",
+      "signature": "namespace halib_image",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 446,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/wrap_affine/hahaha_image_process_wrap_affine_rotate.h#L446",
+      "children": []
+    }
+  ]
+}

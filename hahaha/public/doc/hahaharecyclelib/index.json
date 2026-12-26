@@ -1,0 +1,19 @@
+{
+  "name": "hahaharecyclelib",
+  "relativePath": "hahaharecyclelib",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaharecyclelib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahaharecyclelib/hahaharecyclelib.cpp",
+      "jsonPath": "hahaharecyclelib/hahaharecyclelib.cpp.json"
+    },
+    {
+      "name": "hahaharecyclelib.h",
+      "nodeType": "file",
+      "relativePath": "hahaharecyclelib/hahaharecyclelib.h",
+      "jsonPath": "hahaharecyclelib/hahaharecyclelib.h.json"
+    }
+  ]
+}

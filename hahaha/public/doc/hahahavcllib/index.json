@@ -1,0 +1,49 @@
+{
+  "name": "hahahavcllib",
+  "relativePath": "hahahavcllib",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "define",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/define",
+      "jsonPath": "hahahavcllib/define/index.json"
+    },
+    {
+      "name": "function",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/function",
+      "jsonPath": "hahahavcllib/function/index.json"
+    },
+    {
+      "name": "image_view",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/image_view",
+      "jsonPath": "hahahavcllib/image_view/index.json"
+    },
+    {
+      "name": "parameter_mapping",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/parameter_mapping",
+      "jsonPath": "hahahavcllib/parameter_mapping/index.json"
+    },
+    {
+      "name": "ui",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/ui",
+      "jsonPath": "hahahavcllib/ui/index.json"
+    },
+    {
+      "name": "hahahavcllib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/hahahavcllib.cpp",
+      "jsonPath": "hahahavcllib/hahahavcllib.cpp.json"
+    },
+    {
+      "name": "hahahavcllib.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/hahahavcllib.h",
+      "jsonPath": "hahahavcllib/hahahavcllib.h.json"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "parameter_mapping",
+  "relativePath": "hahahavcllib/parameter_mapping",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "base",
+      "nodeType": "folder",
+      "relativePath": "hahahavcllib/parameter_mapping/base",
+      "jsonPath": "hahahavcllib/parameter_mapping/base/index.json"
+    },
+    {
+      "name": "hahaha_parameter_mapping.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp",
+      "jsonPath": "hahahavcllib/parameter_mapping/hahaha_parameter_mapping.cpp.json"
+    },
+    {
+      "name": "hahaha_parameter_mapping.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/parameter_mapping/hahaha_parameter_mapping.h",
+      "jsonPath": "hahahavcllib/parameter_mapping/hahaha_parameter_mapping.h.json"
+    }
+  ]
+}

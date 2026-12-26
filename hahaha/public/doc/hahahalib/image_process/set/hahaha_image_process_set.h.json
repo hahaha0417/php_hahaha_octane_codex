@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_image_process_set.h",
+  "relativePath": "hahahalib/image_process/set/hahaha_image_process_set.h",
+  "directoryPath": "hahahalib/image_process/set",
+  "sourceFilePath": "D:/hahahalib/hahahalib/image_process/set/hahaha_image_process_set.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/set/hahaha_image_process_set.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/image_process/set/hahaha_image_process_set.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 90,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/set/hahaha_image_process_set.h#L13",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/set/hahaha_image_process_set.h#L18",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "set",
+      "qualifiedName": "set",
+      "signature": "namespace set",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/set/hahaha_image_process_set.h#L23",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_process_set",
+      "qualifiedName": "hahaha_image_process_set",
+      "signature": "class hahaha_image_process_set",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 27,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/set/hahaha_image_process_set.h#L27",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_image",
+      "qualifiedName": "halib_image",
+      "signature": "namespace halib_image",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 75,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/set/hahaha_image_process_set.h#L75",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "fileName": "hahaha_memory_mapping.h",
+  "relativePath": "hahahalib/memory_mapping/hahaha_memory_mapping.h",
+  "directoryPath": "hahahalib/memory_mapping",
+  "sourceFilePath": "D:/hahahalib/hahahalib/memory_mapping/hahaha_memory_mapping.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/memory_mapping/hahaha_memory_mapping.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 69,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 12,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L12",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_memory_mapping",
+      "qualifiedName": "hahaha_memory_mapping",
+      "signature": "class hahaha_memory_mapping",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 16,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L16",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_memory_mapping\u0026 hmm);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 34,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L34",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_memory_mapping\u0026\u0026 hmm) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 36,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L36",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Create",
+      "qualifiedName": "Create",
+      "signature": "int Create(const std::wstring\u0026 name, size_t size);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Open",
+      "qualifiedName": "Open",
+      "signature": "int Open(const std::wstring\u0026 name);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Close",
+      "qualifiedName": "Close",
+      "signature": "int Close();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 44,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L44",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 47,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/memory_mapping/hahaha_memory_mapping.h#L47",
+      "children": []
+    }
+  ]
+}

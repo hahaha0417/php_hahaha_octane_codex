@@ -1,0 +1,43 @@
+{
+  "name": "bitmap",
+  "relativePath": "hahahavcllib/function/bitmap",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_function_bitmap_gif.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_gif.cpp",
+      "jsonPath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_gif.cpp.json"
+    },
+    {
+      "name": "hahaha_function_bitmap_gif.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_gif.h",
+      "jsonPath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_gif.h.json"
+    },
+    {
+      "name": "hahaha_function_bitmap_jpeg.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_jpeg.cpp",
+      "jsonPath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_jpeg.cpp.json"
+    },
+    {
+      "name": "hahaha_function_bitmap_jpeg.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_jpeg.h",
+      "jsonPath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_jpeg.h.json"
+    },
+    {
+      "name": "hahaha_function_bitmap_png.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_png.cpp",
+      "jsonPath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_png.cpp.json"
+    },
+    {
+      "name": "hahaha_function_bitmap_png.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h",
+      "jsonPath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h.json"
+    }
+  ]
+}

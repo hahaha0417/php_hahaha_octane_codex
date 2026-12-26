@@ -1,0 +1,109 @@
+{
+  "fileName": "hahaha_information_process.h",
+  "relativePath": "hahahalib/information/hahaha_information_process.h",
+  "directoryPath": "hahahalib/information",
+  "sourceFilePath": "D:/hahahalib/hahahalib/information/hahaha_information_process.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/information/hahaha_information_process.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 73,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L18",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_information_process_item",
+      "qualifiedName": "hahaha_information_process_item",
+      "signature": "class hahaha_information_process_item;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L21",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_information_process",
+      "qualifiedName": "hahaha_information_process",
+      "signature": "class hahaha_information_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L23",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_information_process\u0026 hip);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_information_process\u0026\u0026 hip) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 45,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L45",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Enum_Windows_Procedure",
+      "qualifiedName": "Enum_Windows_Procedure",
+      "signature": "static BOOL CALLBACK Enum_Windows_Procedure(HWND hwnd, LPARAM lparam);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 49,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L49",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Get_All",
+      "qualifiedName": "Get_All",
+      "signature": "int Get_All();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 52,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/hahaha_information_process.h#L52",
+      "children": []
+    }
+  ]
+}

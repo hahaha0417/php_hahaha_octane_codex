@@ -1,0 +1,109 @@
+{
+  "fileName": "hahaha_function_bitmap_png.h",
+  "relativePath": "hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h",
+  "directoryPath": "hahahavcllib/function/bitmap",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 80,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 16,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L16",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "function",
+      "qualifiedName": "function",
+      "signature": "namespace function",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L21",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "bitmap",
+      "qualifiedName": "bitmap",
+      "signature": "namespace bitmap",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 25,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L25",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_function_bitmap_png",
+      "qualifiedName": "hahaha_function_bitmap_png",
+      "signature": "class hahaha_function_bitmap_png",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 29,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L29",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Load",
+      "qualifiedName": "Load",
+      "signature": "static halib_def::result Load(const std::wstring\u0026 filename, halib::bitmap_argb\u0026 bitmap_argb);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 33,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L33",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Save",
+      "qualifiedName": "Save",
+      "signature": "static halib_def::result Save(const std::wstring\u0026 filename, halib::bitmap_argb\u0026 bitmap_argb, int compress_level = 0);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 36,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L36",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_function",
+      "qualifiedName": "halib_function",
+      "signature": "namespace halib_function",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 53,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L53",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "f_lib",
+      "qualifiedName": "f_lib",
+      "signature": "namespace f_lib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 67,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/function/bitmap/hahaha_function_bitmap_png.h#L67",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_define_parameter_mapping_type.h",
+  "relativePath": "hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.h",
+  "directoryPath": "hahahavcllib/define/parameter_mapping",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 53,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.h#L11",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_parameter_mapping_type",
+      "qualifiedName": "hahaha_define_parameter_mapping_type",
+      "signature": "enum class hahaha_define_parameter_mapping_type",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.h#L14",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def",
+      "qualifiedName": "halib_def",
+      "signature": "namespace halib_def",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 35,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.h#L35",
+      "children": []
+    }
+  ]
+}

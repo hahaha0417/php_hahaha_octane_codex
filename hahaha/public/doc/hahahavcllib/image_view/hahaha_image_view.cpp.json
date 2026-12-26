@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_image_view.cpp",
+  "relativePath": "hahahavcllib/image_view/hahaha_image_view.cpp",
+  "directoryPath": "hahahavcllib/image_view",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/image_view/hahaha_image_view.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/hahaha_image_view.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/image_view/hahaha_image_view.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 2409,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "/---------------------------------------------------------------------------",
+      "rawComment": "/---------------------------------------------------------------------------\r\n/\tf_lib::bmp::Load(L\u0022C:\\\\Users\\\\hahaha\\\\Desktop\\\\ttt\\\\4K_hor_gray.jpg\u0022, *bitmap_gray_image_view_);\r\n/\tha::Image_View_-\u003EView_Direction_ = halib_def::image_view_view_direction::ROTATE_270;",
+      "accessModifier": "public",
+      "lineNumber": 70,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/hahaha_image_view.cpp#L70",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_define_parameter_mapping_type.cpp",
+  "relativePath": "hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.cpp",
+  "directoryPath": "hahahavcllib/define/parameter_mapping",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 27,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/parameter_mapping/hahaha_define_parameter_mapping_type.cpp#L11",
+      "children": []
+    }
+  ]
+}

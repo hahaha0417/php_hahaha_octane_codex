@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_define_image_process_warp_affine.h",
+  "relativePath": "hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h",
+  "directoryPath": "hahahalib/define/image_process/warp_affine",
+  "sourceFilePath": "D:/hahahalib/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 67,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h#L11",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h#L15",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "warp_affine",
+      "qualifiedName": "warp_affine",
+      "signature": "namespace warp_affine",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h#L20",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_image_process_warp_affine",
+      "qualifiedName": "hahaha_define_image_process_warp_affine",
+      "signature": "enum class hahaha_define_image_process_warp_affine",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h#L23",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def_image",
+      "qualifiedName": "halib_def_image",
+      "signature": "namespace halib_def_image",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 50,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/define/image_process/warp_affine/hahaha_define_image_process_warp_affine.h#L50",
+      "children": []
+    }
+  ]
+}

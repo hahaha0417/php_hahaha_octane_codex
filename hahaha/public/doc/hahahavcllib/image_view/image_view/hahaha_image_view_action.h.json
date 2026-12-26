@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_image_view_action.h",
+  "relativePath": "hahahavcllib/image_view/image_view/hahaha_image_view_action.h",
+  "directoryPath": "hahahavcllib/image_view/image_view",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/image_view/image_view/hahaha_image_view_action.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_action.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/image_view/image_view/hahaha_image_view_action.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 57,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_action.h#L11",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_view_action",
+      "qualifiedName": "hahaha_image_view_action",
+      "signature": "class hahaha_image_view_action",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_action.h#L15",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_image_view_action\u0026 hiva);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 32,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_action.h#L32",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_image_view_action\u0026\u0026 hiva) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 34,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_action.h#L34",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 37,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_action.h#L37",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_token_string.cpp",
+  "relativePath": "hahahalib/token/hahaha_token_string.cpp",
+  "directoryPath": "hahahalib/token",
+  "sourceFilePath": "D:/hahahalib/hahahalib/token/hahaha_token_string.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_string.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/token/hahaha_token_string.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 164,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/token/hahaha_token_string.cpp#L14",
+      "children": []
+    }
+  ]
+}

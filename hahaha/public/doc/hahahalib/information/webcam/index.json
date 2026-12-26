@@ -1,0 +1,19 @@
+{
+  "name": "webcam",
+  "relativePath": "hahahalib/information/webcam",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_information_webcam_item.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/webcam/hahaha_information_webcam_item.cpp",
+      "jsonPath": "hahahalib/information/webcam/hahaha_information_webcam_item.cpp.json"
+    },
+    {
+      "name": "hahaha_information_webcam_item.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/information/webcam/hahaha_information_webcam_item.h",
+      "jsonPath": "hahahalib/information/webcam/hahaha_information_webcam_item.h.json"
+    }
+  ]
+}

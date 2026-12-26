@@ -1,0 +1,37 @@
+{
+  "fileName": "hahaha_capture_form_desktop_duplication.cpp",
+  "relativePath": "hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp",
+  "directoryPath": "hahahalib/capture/form",
+  "sourceFilePath": "D:/hahahalib/hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 505,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "/\tHWND hwnd = GetForegroundWindow();   // \u6216\u4EFB\u4F55\u4F60\u8981\u7684\u65B9\u6CD5",
+      "rawComment": "/\tHWND hwnd = GetForegroundWindow();   // \u6216\u4EFB\u4F55\u4F60\u8981\u7684\u65B9\u6CD5\r\n/ \u2605 \u8981\u4E0D\u8981\u5305\u542B\u6A19\u984C\u6B04\uFF1F\r\n/\tcapture_form_desktop_duplication_.Grab(halib::roi(100, 100, 200, 200));\r\n/\tcapture_form_desktop_duplication_.Close();",
+      "accessModifier": "public",
+      "lineNumber": 52,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp#L52",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "pixels",
+      "qualifiedName": "pixels",
+      "signature": "std::vector\u003Cuint32_t\u003E pixels(w * h);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 446,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/capture/form/hahaha_capture_form_desktop_duplication.cpp#L446",
+      "children": []
+    }
+  ]
+}

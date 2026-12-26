@@ -1,0 +1,31 @@
+{
+  "name": "desktop",
+  "relativePath": "hahahalib/capture/desktop",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_capture_desktop_desktop_duplication.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp",
+      "jsonPath": "hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_desktop_desktop_duplication.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h",
+      "jsonPath": "hahahalib/capture/desktop/hahaha_capture_desktop_desktop_duplication.h.json"
+    },
+    {
+      "name": "hahaha_capture_desktop_gdi.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/desktop/hahaha_capture_desktop_gdi.cpp",
+      "jsonPath": "hahahalib/capture/desktop/hahaha_capture_desktop_gdi.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_desktop_gdi.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/desktop/hahaha_capture_desktop_gdi.h",
+      "jsonPath": "hahahalib/capture/desktop/hahaha_capture_desktop_gdi.h.json"
+    }
+  ]
+}

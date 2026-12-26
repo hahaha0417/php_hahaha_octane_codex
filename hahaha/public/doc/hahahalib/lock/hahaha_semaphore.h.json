@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_semaphore.h",
+  "relativePath": "hahahalib/lock/hahaha_semaphore.h",
+  "directoryPath": "hahahalib/lock",
+  "sourceFilePath": "D:/hahahalib/hahahalib/lock/hahaha_semaphore.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/lock/hahaha_semaphore.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 69,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L14",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_semaphore",
+      "qualifiedName": "hahaha_semaphore",
+      "signature": "class hahaha_semaphore",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L18",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_semaphore\u0026 ht);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 35,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L35",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_semaphore\u0026\u0026 ht) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 37,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L37",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Create",
+      "qualifiedName": "Create",
+      "signature": "int Create(const std::wstring\u0026 name = L\u0022\u0022,const int\u0026 count_initial = 4, const int\u0026 count_max = 4);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 43,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L43",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Close",
+      "qualifiedName": "Close",
+      "signature": "int Close();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 45,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L45",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Lock",
+      "qualifiedName": "Lock",
+      "signature": "hahaha_define_sync Lock(const DWORD\u0026 milliseconds = INFINITE);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 50,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L50",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Un_Lock",
+      "qualifiedName": "Un_Lock",
+      "signature": "int Un_Lock();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 52,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/lock/hahaha_semaphore.h#L52",
+      "children": []
+    }
+  ]
+}

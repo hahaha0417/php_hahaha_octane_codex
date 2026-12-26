@@ -1,0 +1,19 @@
+{
+  "name": "dshow",
+  "relativePath": "hahahalib/define/dshow",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_dshow_qedit.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/dshow/hahaha_define_dshow_qedit.cpp",
+      "jsonPath": "hahahalib/define/dshow/hahaha_define_dshow_qedit.cpp.json"
+    },
+    {
+      "name": "hahaha_define_dshow_qedit.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/dshow/hahaha_define_dshow_qedit.h",
+      "jsonPath": "hahahalib/define/dshow/hahaha_define_dshow_qedit.h.json"
+    }
+  ]
+}

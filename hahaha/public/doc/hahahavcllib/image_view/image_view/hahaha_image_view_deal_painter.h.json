@@ -1,0 +1,121 @@
+{
+  "fileName": "hahaha_image_view_deal_painter.h",
+  "relativePath": "hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h",
+  "directoryPath": "hahahavcllib/image_view/image_view",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 65,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L15",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_view_painter",
+      "qualifiedName": "hahaha_image_view_painter",
+      "signature": "class hahaha_image_view_painter;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L18",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_view_deal_painter",
+      "qualifiedName": "hahaha_image_view_deal_painter",
+      "signature": "class hahaha_image_view_deal_painter",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 20,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L20",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_image_view_deal_painter\u0026 hivdp);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 37,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L37",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_image_view_deal_painter\u0026\u0026 hivdp) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 39,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L39",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Add_Painter",
+      "qualifiedName": "Add_Painter",
+      "signature": "halib_def::result Add_Painter(hahaha_image_view_painter* painter);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L46",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Delete_Painter",
+      "qualifiedName": "Delete_Painter",
+      "signature": "halib_def::result Delete_Painter(const hahaha_image_view_painter* painter);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 48,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L48",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Clear_Painter",
+      "qualifiedName": "Clear_Painter",
+      "signature": "halib_def::result Clear_Painter();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 50,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/image_view/hahaha_image_view_deal_painter.h#L50",
+      "children": []
+    }
+  ]
+}

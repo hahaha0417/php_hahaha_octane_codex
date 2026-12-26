@@ -1,0 +1,31 @@
+{
+  "name": "painter",
+  "relativePath": "hahahavcllib/image_view/painter",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_image_view_painter_action.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_action.cpp",
+      "jsonPath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_action.cpp.json"
+    },
+    {
+      "name": "hahaha_image_view_painter_action.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_action.h",
+      "jsonPath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_action.h.json"
+    },
+    {
+      "name": "hahaha_image_view_painter_event.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_event.cpp",
+      "jsonPath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_event.cpp.json"
+    },
+    {
+      "name": "hahaha_image_view_painter_event.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h",
+      "jsonPath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_event.h.json"
+    }
+  ]
+}

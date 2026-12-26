@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_image_process_copy.h",
+  "relativePath": "hahahalib/image_process/copy/hahaha_image_process_copy.h",
+  "directoryPath": "hahahalib/image_process/copy",
+  "sourceFilePath": "D:/hahahalib/hahahalib/image_process/copy/hahaha_image_process_copy.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/copy/hahaha_image_process_copy.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/image_process/copy/hahaha_image_process_copy.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 105,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 13,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/copy/hahaha_image_process_copy.h#L13",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "image_process",
+      "qualifiedName": "image_process",
+      "signature": "namespace image_process",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/copy/hahaha_image_process_copy.h#L18",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "copy",
+      "qualifiedName": "copy",
+      "signature": "namespace copy",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 23,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/copy/hahaha_image_process_copy.h#L23",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_image_process_copy",
+      "qualifiedName": "hahaha_image_process_copy",
+      "signature": "class hahaha_image_process_copy",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 27,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/copy/hahaha_image_process_copy.h#L27",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_image",
+      "qualifiedName": "halib_image",
+      "signature": "namespace halib_image",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 90,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/image_process/copy/hahaha_image_process_copy.h#L90",
+      "children": []
+    }
+  ]
+}

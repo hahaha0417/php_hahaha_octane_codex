@@ -1,0 +1,19 @@
+{
+  "name": "xml",
+  "relativePath": "hahahalib/define/xml",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_xml_type.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/xml/hahaha_define_xml_type.cpp",
+      "jsonPath": "hahahalib/define/xml/hahaha_define_xml_type.cpp.json"
+    },
+    {
+      "name": "hahaha_define_xml_type.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/xml/hahaha_define_xml_type.h",
+      "jsonPath": "hahahalib/define/xml/hahaha_define_xml_type.h.json"
+    }
+  ]
+}

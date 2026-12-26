@@ -1,0 +1,49 @@
+{
+  "name": "webcam",
+  "relativePath": "hahahalib/capture/webcam",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "direct_show",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/capture/webcam/direct_show",
+      "jsonPath": "hahahalib/capture/webcam/direct_show/index.json"
+    },
+    {
+      "name": "hahaha_capture_webcam_direct_show.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp",
+      "jsonPath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_webcam_direct_show.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.h",
+      "jsonPath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show.h.json"
+    },
+    {
+      "name": "hahaha_capture_webcam_direct_show_origin.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show_origin.cpp",
+      "jsonPath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show_origin.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_webcam_direct_show_origin.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show_origin.h",
+      "jsonPath": "hahahalib/capture/webcam/hahaha_capture_webcam_direct_show_origin.h.json"
+    },
+    {
+      "name": "hahaha_capture_webcam_media_foundation.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp",
+      "jsonPath": "hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.cpp.json"
+    },
+    {
+      "name": "hahaha_capture_webcam_media_foundation.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.h",
+      "jsonPath": "hahahalib/capture/webcam/hahaha_capture_webcam_media_foundation.h.json"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_ini.cpp",
+  "relativePath": "hahahalib/ini/hahaha_ini.cpp",
+  "directoryPath": "hahahalib/ini",
+  "sourceFilePath": "D:/hahahalib/hahahalib/ini/hahaha_ini.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/ini/hahaha_ini.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 318,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 36,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/ini/hahaha_ini.cpp#L36",
+      "children": []
+    }
+  ]
+}

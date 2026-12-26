@@ -1,0 +1,19 @@
+{
+  "name": "ui",
+  "relativePath": "hahahalib/ui",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_ui_message.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/ui/hahaha_ui_message.cpp",
+      "jsonPath": "hahahalib/ui/hahaha_ui_message.cpp.json"
+    },
+    {
+      "name": "hahaha_ui_message.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/ui/hahaha_ui_message.h",
+      "jsonPath": "hahahalib/ui/hahaha_ui_message.h.json"
+    }
+  ]
+}

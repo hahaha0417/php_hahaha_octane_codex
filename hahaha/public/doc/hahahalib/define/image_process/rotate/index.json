@@ -1,0 +1,19 @@
+{
+  "name": "rotate",
+  "relativePath": "hahahalib/define/image_process/rotate",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_image_process_rotate.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.cpp",
+      "jsonPath": "hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_process_rotate.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h",
+      "jsonPath": "hahahalib/define/image_process/rotate/hahaha_define_image_process_rotate.h.json"
+    }
+  ]
+}

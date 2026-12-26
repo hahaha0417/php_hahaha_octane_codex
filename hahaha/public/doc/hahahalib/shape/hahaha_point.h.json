@@ -1,0 +1,97 @@
+{
+  "fileName": "hahaha_point.h",
+  "relativePath": "hahahalib/shape/hahaha_point.h",
+  "directoryPath": "hahahalib/shape",
+  "sourceFilePath": "D:/hahahalib/hahahalib/shape/hahaha_point.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/shape/hahaha_point.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 91,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h#L11",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_point",
+      "qualifiedName": "hahaha_point",
+      "signature": "class hahaha_point",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h#L15",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_point\u0026 hp);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 40,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h#L40",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_point\u0026\u0026 hp) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 42,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h#L42",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 45,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h#L45",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 60,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h#L60",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib",
+      "qualifiedName": "halib",
+      "signature": "namespace halib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 76,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/hahaha_point.h#L76",
+      "children": []
+    }
+  ]
+}

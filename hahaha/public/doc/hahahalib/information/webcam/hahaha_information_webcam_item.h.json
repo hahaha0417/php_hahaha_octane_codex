@@ -1,0 +1,73 @@
+{
+  "fileName": "hahaha_information_webcam_item.h",
+  "relativePath": "hahahalib/information/webcam/hahaha_information_webcam_item.h",
+  "directoryPath": "hahahalib/information/webcam",
+  "sourceFilePath": "D:/hahahalib/hahahalib/information/webcam/hahaha_information_webcam_item.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/information/webcam/hahaha_information_webcam_item.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 64,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.h#L21",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_information_webcam_item",
+      "qualifiedName": "hahaha_information_webcam_item",
+      "signature": "class hahaha_information_webcam_item",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 24,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.h#L24",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Copy",
+      "qualifiedName": "Copy",
+      "signature": "void Copy(const hahaha_information_webcam_item\u0026 hiwi);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 41,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.h#L41",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Move",
+      "qualifiedName": "Move",
+      "signature": "void Move(hahaha_information_webcam_item\u0026\u0026 hiwi) noexcept;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 43,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.h#L43",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Reset",
+      "qualifiedName": "Reset",
+      "signature": "int Reset();",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 46,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/information/webcam/hahaha_information_webcam_item.h#L46",
+      "children": []
+    }
+  ]
+}

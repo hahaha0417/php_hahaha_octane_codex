@@ -1,0 +1,19 @@
+{
+  "name": "hahahadumplib",
+  "relativePath": "hahahadumplib",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahahadumplib.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahadumplib/hahahadumplib.cpp",
+      "jsonPath": "hahahadumplib/hahahadumplib.cpp.json"
+    },
+    {
+      "name": "hahahadumplib.h",
+      "nodeType": "file",
+      "relativePath": "hahahadumplib/hahahadumplib.h",
+      "jsonPath": "hahahadumplib/hahahadumplib.h.json"
+    }
+  ]
+}

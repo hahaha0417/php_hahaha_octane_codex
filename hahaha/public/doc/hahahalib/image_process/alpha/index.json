@@ -1,0 +1,19 @@
+{
+  "name": "alpha",
+  "relativePath": "hahahalib/image_process/alpha",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_image_process_alpha_comp.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp",
+      "jsonPath": "hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.cpp.json"
+    },
+    {
+      "name": "hahaha_image_process_alpha_comp.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.h",
+      "jsonPath": "hahahalib/image_process/alpha/hahaha_image_process_alpha_comp.h.json"
+    }
+  ]
+}

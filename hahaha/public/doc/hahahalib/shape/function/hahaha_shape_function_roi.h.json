@@ -1,0 +1,97 @@
+{
+  "fileName": "hahaha_shape_function_roi.h",
+  "relativePath": "hahahalib/shape/function/hahaha_shape_function_roi.h",
+  "directoryPath": "hahahalib/shape/function",
+  "sourceFilePath": "D:/hahahalib/hahahalib/shape/function/hahaha_shape_function_roi.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahalib/shape/function/hahaha_shape_function_roi.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 71,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 15,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h#L15",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_bitmap",
+      "qualifiedName": "hahaha_bitmap",
+      "signature": "class hahaha_bitmap;",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 18,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h#L18",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "shape",
+      "qualifiedName": "shape",
+      "signature": "namespace shape",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 21,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h#L21",
+      "children": []
+    },
+    {
+      "kind": "class",
+      "name": "hahaha_shape_function_roi",
+      "qualifiedName": "hahaha_shape_function_roi",
+      "signature": "class hahaha_shape_function_roi",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 25,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h#L25",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Is_Point_In",
+      "qualifiedName": "Is_Point_In",
+      "signature": "static bool Is_Point_In(const hahahalib::hahaha_roi\u003CT\u003E\u0026 roi, const hahahalib::hahaha_point\u003CT\u003E\u0026 point);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 30,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h#L30",
+      "children": []
+    },
+    {
+      "kind": "function",
+      "name": "Fix_Roi_Fix_Bitmap_Ratio",
+      "qualifiedName": "Fix_Roi_Fix_Bitmap_Ratio",
+      "signature": "static int Fix_Roi_Fix_Bitmap_Ratio(hahahalib::hahaha_roi\u003CT\u003E\u0026 roi, const hahaha_bitmap\u0026 bitmap, const double\u0026 dx, const double\u0026 dy, halib_def::shape_rectangle_control_point control_point);",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 32,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h#L32",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_shape",
+      "qualifiedName": "halib_shape",
+      "signature": "namespace halib_shape",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 51,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahalib/shape/function/hahaha_shape_function_roi.h#L51",
+      "children": []
+    }
+  ]
+}

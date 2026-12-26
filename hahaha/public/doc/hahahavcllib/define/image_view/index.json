@@ -1,0 +1,31 @@
+{
+  "name": "image_view",
+  "relativePath": "hahahavcllib/define/image_view",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_image_view_view_direction.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_direction.cpp",
+      "jsonPath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_direction.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_view_view_direction.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_direction.h",
+      "jsonPath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_direction.h.json"
+    },
+    {
+      "name": "hahaha_define_image_view_view_thumbnail_interpolatation.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.cpp",
+      "jsonPath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_view_view_thumbnail_interpolatation.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h",
+      "jsonPath": "hahahavcllib/define/image_view/hahaha_define_image_view_view_thumbnail_interpolatation.h.json"
+    }
+  ]
+}

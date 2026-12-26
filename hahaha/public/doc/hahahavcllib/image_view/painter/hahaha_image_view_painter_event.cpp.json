@@ -1,0 +1,25 @@
+{
+  "fileName": "hahaha_image_view_painter_event.cpp",
+  "relativePath": "hahahavcllib/image_view/painter/hahaha_image_view_painter_event.cpp",
+  "directoryPath": "hahahavcllib/image_view/painter",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.cpp",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.cpp",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.cpp",
+  "extension": ".cpp",
+  "language": "C\u002B\u002B",
+  "lineCount": 1153,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 10,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/image_view/painter/hahaha_image_view_painter_event.cpp#L10",
+      "children": []
+    }
+  ]
+}

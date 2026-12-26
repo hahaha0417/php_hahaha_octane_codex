@@ -1,0 +1,49 @@
+{
+  "fileName": "hahaha_define_vcl_field.h",
+  "relativePath": "hahahavcllib/define/vcl/hahaha_define_vcl_field.h",
+  "directoryPath": "hahahavcllib/define/vcl",
+  "sourceFilePath": "D:/hahahalib/hahahavcllib/define/vcl/hahaha_define_vcl_field.h",
+  "gitHubBlobUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.h",
+  "gitHubRawUrl": "https://raw.githubusercontent.com/hahaha0417/hahahalib/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.h",
+  "extension": ".h",
+  "language": "C\u002B\u002B",
+  "lineCount": 55,
+  "symbols": [
+    {
+      "kind": "namespace",
+      "name": "hahahalib",
+      "qualifiedName": "hahahalib",
+      "signature": "namespace hahahalib",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 11,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.h#L11",
+      "children": []
+    },
+    {
+      "kind": "enum",
+      "name": "hahaha_define_vcl_field",
+      "qualifiedName": "hahaha_define_vcl_field",
+      "signature": "enum class hahaha_define_vcl_field",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "private",
+      "lineNumber": 14,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.h#L14",
+      "children": []
+    },
+    {
+      "kind": "namespace",
+      "name": "halib_def",
+      "qualifiedName": "halib_def",
+      "signature": "namespace halib_def",
+      "summary": "",
+      "rawComment": "",
+      "accessModifier": "public",
+      "lineNumber": 37,
+      "gitHubUrl": "https://github.com/hahaha0417/hahahalib/blob/master/hahahavcllib/define/vcl/hahaha_define_vcl_field.h#L37",
+      "children": []
+    }
+  ]
+}

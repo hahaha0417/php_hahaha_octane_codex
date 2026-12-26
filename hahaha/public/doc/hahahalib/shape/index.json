@@ -1,0 +1,73 @@
+{
+  "name": "shape",
+  "relativePath": "hahahalib/shape",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "function",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/shape/function",
+      "jsonPath": "hahahalib/shape/function/index.json"
+    },
+    {
+      "name": "hahaha_line.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_line.cpp",
+      "jsonPath": "hahahalib/shape/hahaha_line.cpp.json"
+    },
+    {
+      "name": "hahaha_line.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_line.h",
+      "jsonPath": "hahahalib/shape/hahaha_line.h.json"
+    },
+    {
+      "name": "hahaha_line_segment.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_line_segment.cpp",
+      "jsonPath": "hahahalib/shape/hahaha_line_segment.cpp.json"
+    },
+    {
+      "name": "hahaha_line_segment.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_line_segment.h",
+      "jsonPath": "hahahalib/shape/hahaha_line_segment.h.json"
+    },
+    {
+      "name": "hahaha_point.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_point.cpp",
+      "jsonPath": "hahahalib/shape/hahaha_point.cpp.json"
+    },
+    {
+      "name": "hahaha_point.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_point.h",
+      "jsonPath": "hahahalib/shape/hahaha_point.h.json"
+    },
+    {
+      "name": "hahaha_rectangle.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_rectangle.cpp",
+      "jsonPath": "hahahalib/shape/hahaha_rectangle.cpp.json"
+    },
+    {
+      "name": "hahaha_rectangle.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_rectangle.h",
+      "jsonPath": "hahahalib/shape/hahaha_rectangle.h.json"
+    },
+    {
+      "name": "hahaha_roi.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_roi.cpp",
+      "jsonPath": "hahahalib/shape/hahaha_roi.cpp.json"
+    },
+    {
+      "name": "hahaha_roi.h",
+      "nodeType": "file",
+      "relativePath": "hahahalib/shape/hahaha_roi.h",
+      "jsonPath": "hahahalib/shape/hahaha_roi.h.json"
+    }
+  ]
+}

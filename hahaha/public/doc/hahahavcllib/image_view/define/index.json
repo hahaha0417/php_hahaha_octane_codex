@@ -1,0 +1,31 @@
+{
+  "name": "define",
+  "relativePath": "hahahavcllib/image_view/define",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "hahaha_define_image_view.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/define/hahaha_define_image_view.cpp",
+      "jsonPath": "hahahavcllib/image_view/define/hahaha_define_image_view.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_view.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/define/hahaha_define_image_view.h",
+      "jsonPath": "hahahavcllib/image_view/define/hahaha_define_image_view.h.json"
+    },
+    {
+      "name": "hahaha_define_image_view_result.cpp",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/define/hahaha_define_image_view_result.cpp",
+      "jsonPath": "hahahavcllib/image_view/define/hahaha_define_image_view_result.cpp.json"
+    },
+    {
+      "name": "hahaha_define_image_view_result.h",
+      "nodeType": "file",
+      "relativePath": "hahahavcllib/image_view/define/hahaha_define_image_view_result.h",
+      "jsonPath": "hahahavcllib/image_view/define/hahaha_define_image_view_result.h.json"
+    }
+  ]
+}

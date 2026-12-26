@@ -1,0 +1,31 @@
+{
+  "name": "image_process",
+  "relativePath": "hahahalib/define/image_process",
+  "nodeType": "folder",
+  "children": [
+    {
+      "name": "alpha",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/image_process/alpha",
+      "jsonPath": "hahahalib/define/image_process/alpha/index.json"
+    },
+    {
+      "name": "resize",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/image_process/resize",
+      "jsonPath": "hahahalib/define/image_process/resize/index.json"
+    },
+    {
+      "name": "rotate",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/image_process/rotate",
+      "jsonPath": "hahahalib/define/image_process/rotate/index.json"
+    },
+    {
+      "name": "warp_affine",
+      "nodeType": "folder",
+      "relativePath": "hahahalib/define/image_process/warp_affine",
+      "jsonPath": "hahahalib/define/image_process/warp_affine/index.json"
+    }
+  ]
+}
